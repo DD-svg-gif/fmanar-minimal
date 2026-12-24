@@ -1,0 +1,57 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+}
+
+:root {
+  --background: oklch(0.14 0.005 60);
+  --foreground: oklch(0.96 0.008 80);
+  --muted: oklch(0.22 0.006 60);
+  --muted-foreground: oklch(0.7 0.01 70);
+  --accent: oklch(0.78 0.11 75);
+  --accent-foreground: oklch(0.14 0 0);
+  --border: oklch(0.3 0.005 60 / 50%);
+  --gold: oklch(0.78 0.11 75);
+  --gold-soft: oklch(0.88 0.06 80);
+}
+ 
+@layer base {
+  * { border-color: var(--color-border); }
+  html, body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,h2,h3,h4 { font-family: var(--font-display); font-weight: 400; letter-spacing: 0.01em; }
+}
+/* ==================== 移动端专属优化工具类 ==================== */
+
+/* 1. 隐藏横向滚动条（保持触控滑动流畅） */
+.scrollbar-none {
+  -ms-overflow-style: none; /* IE / Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none; /* Chrome / Safari */
+}
+
+/* 2. iPhone 底部安全区域垫高（防止底部按钮被系统手势条遮挡） */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 1rem);
+}
