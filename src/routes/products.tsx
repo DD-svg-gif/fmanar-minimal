@@ -451,7 +451,7 @@ function ProductsPage() {
                     onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openGallery(p); } }}
                 className="group flex flex-col cursor-pointer"
               >
-                <div className={`relative ${p.id ? "aspect-[4/5]" : "aspect-[3/2]"} w-full overflow-hidden rounded-md bg-[#f6f6f6] border border-neutral-200/60 p-2.5 flex items-center justify-center`}>
+                <div className="relative aspect-[3/2] w-full overflow-hidden bg-[#f6f6f6] flex items-center justify-center">
                   {p.tag && (
                     <span className="absolute left-2 top-2 rounded bg-black px-1.5 py-0.5 text-[8px] font-semibold uppercase tracking-wider text-white">
                       {p.tag}
@@ -653,9 +653,9 @@ function ProductsPage() {
                     role="button"
                     tabIndex={0}
                     onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openGallery(p); } }}
-                    className="group block overflow-hidden rounded-lg border border-border/30 bg-neutral-950/40 p-3 transition-all hover:border-[--gold]/50 cursor-pointer"
+                    className="group block overflow-hidden cursor-pointer"
                   >
-                    <div className={`${p.id ? "aspect-[4/5] bg-[#f1efeb] p-3" : "aspect-[3/2] bg-black/40"} overflow-hidden rounded`}>
+                    <div className={`aspect-[3/2] ${p.id ? "bg-[#f1efeb]" : "bg-black/40"} overflow-hidden`}>
                       <ProductImage
                         src={p.img}
                         alt={p.name}
