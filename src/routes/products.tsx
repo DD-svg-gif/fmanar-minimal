@@ -110,9 +110,16 @@ function ProductsPage() {
       : "Living Room";
 
   const [activeCategory, setActiveCategory] = useState<string>(initialCategory);
+  const [minimalCategory, setMinimalCategory] = useState<string | null>(null);
   const [mobileVisibleCount, setMobileVisibleCount] = useState(8);
   const [pcPage, setPcPage] = useState(1);
   const [menuOpen, setMenuOpen] = useState(false);
+  const selectMinimalCategory = (category: string | null) => {
+    setActiveCategory(MINIMAL_COLLECTION);
+    setMinimalCategory(category);
+    setMobileVisibleCount(8);
+    setPcPage(1);
+  };
 
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [currentImgIndex, setCurrentImgIndex] = useState(0);
@@ -123,12 +130,18 @@ function ProductsPage() {
   useEffect(() => {
     if (search.category && search.category in productsByCategory) {
       setActiveCategory(search.category);
+      setMinimalCategory(null);
       setMobileVisibleCount(8);
       setPcPage(1);
     }
   }, [search.category]);
 
-  const currentProducts = productsByCategory[activeCategory] ?? [];
+  const currentProducts = activeCategory === MINIMAL_COLLECTION && minimalCategory
+    ? minimalProducts.filter(product => product.category === minimalCategory)
+    : productsByCategory[activeCategory] ?? [];
+  const displayCategory = activeCategory === MINIMAL_COLLECTION && minimalCategory
+    ? `${MINIMAL_COLLECTION} / ${minimalCategory}`
+    : activeCategory;
   const heroProduct = currentProducts[0] ?? {
     name: "Bespoke Collection",
     img: (productsByCategory[activeCategory] ?? [])[0]?.img ?? "",
@@ -205,7 +218,7 @@ function ProductsPage() {
           <div className="flex items-center justify-between border-b border-white/10 px-6 py-4">
             <div>
               <p className="text-[9px] uppercase tracking-[0.3em] text-[--gold]">
-                {activeCategory} · {currentImgIndex + 1} / {activeImages.length}
+                {displayCategory} · {currentImgIndex + 1} / {activeImages.length}
               </p>
               <h3 className="font-display text-lg font-light tracking-wider text-white">
                 {selectedProduct.name}
@@ -289,7 +302,7 @@ function ProductsPage() {
 
               <a
                 href={`https://wa.me/8618926150696?text=${encodeURIComponent(
-                  `Hi FMANAR, I want to inquire about custom sizing/pricing for the ${selectedProduct.name} (${activeCategory}).`
+                  `Hi FMANAR, I want to inquire about custom sizing/pricing for the ${selectedProduct.name} (${displayCategory}).`
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -360,12 +373,12 @@ function ProductsPage() {
           <ProductImage
             src={heroProduct.img}
             imageWidth={960}
-            alt={activeCategory}
+            alt={displayCategory}
             className="h-full w-full object-cover brightness-[0.9]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
           <h1 className="absolute bottom-5 left-5 font-display text-3xl font-light text-white tracking-wide">
-            {activeCategory}
+            {displayCategory}
           </h1>
         </section>
 
@@ -388,6 +401,7 @@ function ProductsPage() {
                 key={cat}
                 onClick={() => {
                   setActiveCategory(cat);
+                  setMinimalCategory(null);
                   setMobileVisibleCount(8);
                 }}
                 className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-[11px] uppercase tracking-wider transition-all ${
@@ -400,13 +414,23 @@ function ProductsPage() {
               </button>
             ))}
             <button
-              onClick={() => { setActiveCategory(MINIMAL_COLLECTION); setMobileVisibleCount(8); setPcPage(1); }}
+              onClick={() => selectMinimalCategory(null)}
               aria-pressed={activeCategory === MINIMAL_COLLECTION}
               className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-[11px] uppercase tracking-wider transition-all ${activeCategory === MINIMAL_COLLECTION ? "bg-black text-white font-medium" : "bg-neutral-100 text-neutral-600 hover:bg-neutral-200"}`}
             >
               {MINIMAL_COLLECTION}
             </button>
           </div>
+          {activeCategory === MINIMAL_COLLECTION && (
+            <nav aria-label="Bespoke Minimalist categories" className="flex gap-2 overflow-x-auto border-t border-neutral-100 px-5 py-3">
+              {CATEGORIES.map(category => (
+                <button key={category} onClick={() => selectMinimalCategory(category)} aria-pressed={minimalCategory === category}
+                  className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-[11px] transition-colors ${minimalCategory === category ? "bg-black text-white" : "bg-neutral-100 text-neutral-600"}`}>
+                  {category}
+                </button>
+              ))}
+            </nav>
+          )}
           <div className="flex items-center justify-between border-t border-neutral-100 px-5 py-2 text-[10px] uppercase tracking-widest text-neutral-400">
             <span>Showing {currentProducts.length} Pieces</span>
             <span>Tap to View Details</span>
@@ -451,7 +475,7 @@ function ProductsPage() {
                   </p>
                   <div className="flex items-center justify-between pt-1">
                     <span className="text-[9px] uppercase tracking-wider text-neutral-400">
-                      {activeCategory}
+                      {displayCategory}
                     </span>
                     <span className="text-[9px] uppercase tracking-wider text-[#93302c] font-medium">
                       View Details →
@@ -573,6 +597,7 @@ function ProductsPage() {
                         key={cat}
                         onClick={() => {
                           setActiveCategory(cat);
+                          setMinimalCategory(null);
                           setPcPage(1);
                         }}
                         className={`block w-full text-left px-3 py-2 rounded text-sm transition-colors ${
@@ -588,12 +613,21 @@ function ProductsPage() {
                 </div>
                 <div className="border-t border-border/30 pt-6">
                   <button
-                    onClick={() => { setActiveCategory(MINIMAL_COLLECTION); setPcPage(1); setMobileVisibleCount(8); }}
-                    aria-pressed={activeCategory === MINIMAL_COLLECTION}
+                    onClick={() => selectMinimalCategory(null)}
+                    aria-pressed={activeCategory === MINIMAL_COLLECTION && minimalCategory === null}
                     className={`block w-full rounded px-3 py-3 text-left text-xs font-medium tracking-[0.12em] transition-colors ${activeCategory === MINIMAL_COLLECTION ? "bg-neutral-800 text-[--gold]" : "text-muted-foreground hover:text-foreground hover:bg-neutral-900/50"}`}
                   >
                     {MINIMAL_COLLECTION}
                   </button>
+                  <nav aria-label="Bespoke Minimalist categories" className="mt-2 space-y-2 border-l border-border/30 pl-3">
+                    {CATEGORIES.map(category => (
+                      <button key={category} onClick={() => selectMinimalCategory(category)}
+                        aria-pressed={activeCategory === MINIMAL_COLLECTION && minimalCategory === category}
+                        className={`block w-full rounded px-3 py-2 text-left text-sm transition-colors ${activeCategory === MINIMAL_COLLECTION && minimalCategory === category ? "bg-neutral-800 text-[--gold] font-medium" : "text-muted-foreground hover:text-foreground hover:bg-neutral-900/50"}`}>
+                        {category}
+                      </button>
+                    ))}
+                  </nav>
                 </div>
               </div>
             </aside>
@@ -601,7 +635,7 @@ function ProductsPage() {
             <div className="flex-1">
               <div className="mb-8 flex items-center justify-between border-b border-border/30 pb-4">
                 <h1 className="text-2xl font-light tracking-wider font-display">
-                  {activeCategory}
+                  {displayCategory}
                 </h1>
                 <span className="text-xs text-muted-foreground">
                   Showing {currentProducts.length} pieces
@@ -711,3 +745,4 @@ function ProductsPage() {
     </div>
   );
 }
+

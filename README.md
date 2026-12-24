@@ -1,6 +1,6 @@
 # FMANAR — Italian Minimal rebuild
 
-独立新版：保留原站页面布局，增加 156 款意式极简产品及 504 张相册图片的映射。在分类下方点击 **BESPOKE MINIMALIST** 可直接浏览全部新增产品，无需选择风格下拉框。
+独立新版：保留原站页面布局，增加 156 款意式极简产品及 504 张相册图片的映射。在分类下方点击 **BESPOKE MINIMALIST** 可浏览全部新增产品；其下设 Living Room、Dining Room、Bedroom、Office Room、Other 五个子分类，分别展示对应的新产品。手机端同步提供子分类入口。
 
 **上线前必须上传新增图片到阿里云，并配置 `VITE_MINIMAL_OSS_BASE_URL`。** 详见 [新版交付说明](docs/新版交付说明.md)。
 
