@@ -451,7 +451,7 @@ function ProductsPage() {
                     onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openGallery(p); } }}
                 className="group flex flex-col cursor-pointer"
               >
-                <div className="relative aspect-[3/2] w-full overflow-hidden bg-[#f6f6f6] flex items-center justify-center">
+                <div className="relative aspect-[3/2] w-full overflow-hidden bg-background flex items-center justify-center">
                   {p.tag && (
                     <span className="absolute left-2 top-2 rounded bg-black px-1.5 py-0.5 text-[8px] font-semibold uppercase tracking-wider text-white">
                       {p.tag}
@@ -464,7 +464,7 @@ function ProductsPage() {
                     src={p.img}
                     alt={p.name}
                     loading="lazy"
-                    className="h-full w-full object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-105"
+                    className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
 
@@ -655,7 +655,7 @@ function ProductsPage() {
                     onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openGallery(p); } }}
                     className="group block overflow-hidden cursor-pointer"
                   >
-                    <div className={`aspect-[3/2] ${p.id ? "bg-[#f1efeb]" : "bg-black/40"} overflow-hidden`}>
+                    <div className="aspect-[3/2] bg-background overflow-hidden">
                       <ProductImage
                         src={p.img}
                         alt={p.name}
