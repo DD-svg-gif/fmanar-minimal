@@ -45,6 +45,7 @@ const customerServiceRoutes: Record<string, RouteTarget> = {
 
 export type Product = {
   id?: string;
+  productType?: string;
   style?: string;
   name: string;
   img: string;
@@ -71,6 +72,7 @@ const MINIMAL_COLLECTION = "BESPOKE MINIMALIST";
 productsByCategory[MINIMAL_COLLECTION] = minimalProducts;
 
 const CATEGORIES = ["Living Room", "Dining Room", "Bedroom", "Office Room", "Other"];
+const MINIMAL_CATEGORIES = ["Living Room", "Dining Room", "Bedroom", "Office Room", "Lounge Chairs", "Other"];
 const navLeft = ["Home", "Products"];
 const navRight = ["About us", "Contact us"];
 
@@ -423,7 +425,7 @@ function ProductsPage() {
           </div>
           {activeCategory === MINIMAL_COLLECTION && (
             <nav aria-label="Bespoke Minimalist categories" className="flex gap-2 overflow-x-auto border-t border-neutral-100 px-5 py-3">
-              {CATEGORIES.map(category => (
+              {MINIMAL_CATEGORIES.map(category => (
                 <button key={category} onClick={() => selectMinimalCategory(category)} aria-pressed={minimalCategory === category}
                   className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-[11px] transition-colors ${minimalCategory === category ? "bg-black text-white" : "bg-neutral-100 text-neutral-600"}`}>
                   {category}
@@ -449,7 +451,7 @@ function ProductsPage() {
                     onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openGallery(p); } }}
                 className="group flex flex-col cursor-pointer"
               >
-                <div className="relative aspect-[3/2] w-full overflow-hidden rounded-md bg-[#f6f6f6] border border-neutral-200/60 p-2.5 flex items-center justify-center">
+                <div className={`relative ${p.id ? "aspect-[4/5]" : "aspect-[3/2]"} w-full overflow-hidden rounded-md bg-[#f6f6f6] border border-neutral-200/60 p-2.5 flex items-center justify-center`}>
                   {p.tag && (
                     <span className="absolute left-2 top-2 rounded bg-black px-1.5 py-0.5 text-[8px] font-semibold uppercase tracking-wider text-white">
                       {p.tag}
@@ -471,7 +473,7 @@ function ProductsPage() {
                     {p.name}
                   </h3>
                   <p className="text-[10px] text-neutral-500 truncate">
-                    {p.desc ?? "Solid Beech Wood Frame"}
+                    {p.productType ?? p.desc ?? "Solid Beech Wood Frame"}
                   </p>
                   <div className="flex items-center justify-between pt-1">
                     <span className="text-[9px] uppercase tracking-wider text-neutral-400">
@@ -620,7 +622,7 @@ function ProductsPage() {
                     {MINIMAL_COLLECTION}
                   </button>
                   <nav aria-label="Bespoke Minimalist categories" className="mt-2 space-y-2 border-l border-border/30 pl-3">
-                    {CATEGORIES.map(category => (
+                    {MINIMAL_CATEGORIES.map(category => (
                       <button key={category} onClick={() => selectMinimalCategory(category)}
                         aria-pressed={activeCategory === MINIMAL_COLLECTION && minimalCategory === category}
                         className={`block w-full rounded px-3 py-2 text-left text-sm transition-colors ${activeCategory === MINIMAL_COLLECTION && minimalCategory === category ? "bg-neutral-800 text-[--gold] font-medium" : "text-muted-foreground hover:text-foreground hover:bg-neutral-900/50"}`}>
@@ -653,14 +655,15 @@ function ProductsPage() {
                     onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openGallery(p); } }}
                     className="group block overflow-hidden rounded-lg border border-border/30 bg-neutral-950/40 p-3 transition-all hover:border-[--gold]/50 cursor-pointer"
                   >
-                    <div className="aspect-[3/2] overflow-hidden rounded bg-black/40">
+                    <div className={`${p.id ? "aspect-[4/5] bg-[#f1efeb] p-3" : "aspect-[3/2] bg-black/40"} overflow-hidden rounded`}>
                       <ProductImage
                         src={p.img}
                         alt={p.name}
                         loading="lazy"
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                        className={`h-full w-full ${p.id ? "object-contain" : "object-cover"} transition-transform duration-500 group-hover:scale-105`}
                       />
                     </div>
+                    {p.productType && <p className="mt-2 text-[10px] uppercase tracking-wider text-muted-foreground">{p.productType}</p>}
                     <div className="mt-3 flex items-center justify-between">
                       <p className="text-sm font-medium text-foreground truncate">
                         {p.name}
