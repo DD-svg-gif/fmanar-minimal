@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import { MobileHomeCarousel } from "@/components/MobileHomeCarousel";
 import { RequestInfo } from "@/components/RequestInfo";
 import { getCategoryProductCount } from "@/data/product-catalog";
 
@@ -138,33 +139,7 @@ function HomePage() {
           </div>
         )}
 
-  {/* Hero 满版通栏主大图 */}
-<section className="relative aspect-[3/4] w-full overflow-hidden bg-neutral-900">
-  <img
-    src="/HOME/Mxinpin.JPG"
-    alt="The Living Collection 2026"
-    className="h-full w-full object-cover brightness-[0.85]"
-  />
-  {/* 将原先的 via-black/20 改为与第二张图一致的 via-transparent */}
-  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-  
-  <div className="absolute bottom-8 left-5 right-5 space-y-3">
-    <h1 className="font-display text-4xl leading-tight text-white">
-      The Living <br />
-      Collection 2026
-    </h1>
-    <div>
-      <Link
-        to="/products"
-        search={{ category: "Living Room" }}
-        className="inline-block border-b border-white pb-1 text-xs uppercase tracking-[0.25em] text-white hover:border-[--gold] hover:text-[--gold]"
-      >
-        Discover the Collection →
-      </Link>
-    </div>
-  </div>
-</section>
-        
+        <MobileHomeCarousel />
         {/* 极简通知横条 */}
         <div className="border-y border-neutral-800 bg-neutral-950 py-3.5 text-center">
           <a
@@ -176,48 +151,6 @@ function HomePage() {
             Bespoke Architectural Inquiries & Consultation &gt;
           </a>
         </div>
-
-        {/* 通栏大图流：Indoor / Living Spaces */}
-        <section className="relative aspect-[4/5] w-full overflow-hidden bg-neutral-900 mt-2">
-          <img
-            src="/HOME/Mcanzhuo.JPG"
-            alt="Living Collection"
-            loading="lazy"
-            className="h-full w-full object-cover brightness-[0.85]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-          <div className="absolute bottom-8 left-5 space-y-2">
-            <h2 className="font-display text-3xl font-light text-white">Living & Dining</h2>
-            <Link
-              to="/products"
-              search={{ category: "Living Room" }}
-              className="inline-block border-b border-white pb-0.5 text-[11px] uppercase tracking-[0.2em] text-white"
-            >
-              Explore Living Products
-            </Link>
-          </div>
-        </section>
-
-        {/* 通栏大图流：Bedroom & Suites */}
-        <section className="relative aspect-[4/5] w-full overflow-hidden bg-neutral-900 mt-2">
-          <img
-            src="/PRODUCTS/bedroom/Gesu%20Bed.JPG"
-            alt="Bedroom Collection"
-            loading="lazy"
-            className="h-full w-full object-cover brightness-[0.85]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-          <div className="absolute bottom-8 left-5 space-y-2">
-            <h2 className="font-display text-3xl font-light text-white">Bedroom Suite</h2>
-            <Link
-              to="/products"
-              search={{ category: "Bedroom" }}
-              className="inline-block border-b border-white pb-0.5 text-[11px] uppercase tracking-[0.2em] text-white"
-            >
-              Explore Bedroom Products
-            </Link>
-          </div>
-        </section>
 
         {/* 白色设计服务卡片 */}
         <section className="my-2 bg-white px-6 py-12 text-black">

@@ -61,7 +61,7 @@ export function getProductImages(product: Product): string[] {
   return [product.img];
 }
 
-const CATEGORIES = ["Living Room", "Dining Room", "Bedroom", "Office Room", "Other"];
+const CATEGORIES = ["Living Room", "Dining Room", "Bedroom", "Office Room"];
 const MINIMAL_CATEGORIES = ["Living Room", "Dining Room", "Bedroom", "Office Room", "Lounge Chairs", "Other"];
 const navLeft = ["Home", "Products"];
 const navRight = ["About us", "Contact us"];
@@ -307,7 +307,7 @@ function ProductsPage() {
         </div>
       )}
 
-      <div className="block md:hidden bg-white text-black min-h-screen">
+      <div className="block md:hidden bg-background text-foreground min-h-screen">
         <header className="sticky top-0 z-50 flex items-center justify-between bg-black px-5 py-3.5">
           <Link to="/" className="flex flex-col">
             <span className="text-[7px] tracking-[0.35em] text-neutral-400">MORE PHILOSOPHY</span>
@@ -374,63 +374,39 @@ function ProductsPage() {
           </h1>
         </section>
 
-        <section className="px-5 py-7 border-b border-neutral-200">
+        <section className="px-5 py-7 border-b border-border/40">
           <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400 font-semibold">
             {story.kicker}
           </p>
-          <h2 className="mt-2 font-display text-2xl font-normal leading-snug text-neutral-900">
+          <h2 className="mt-2 font-display text-2xl font-normal leading-snug text-foreground">
             {story.title}
           </h2>
-          <p className="mt-3 text-xs leading-relaxed text-neutral-600">
+          <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
             {story.desc}
           </p>
         </section>
 
-        <div className="sticky top-[53px] z-30 border-b border-neutral-200 bg-white/95 backdrop-blur-md">
-          <div className="flex gap-2 overflow-x-auto px-5 py-3 scrollbar-none">
-            {CATEGORIES.map((cat) => (
-              <button
-                key={cat}
-                onClick={() => {
-                  setActiveCategory(cat);
-                  setMinimalCategory(null);
-                  setMobileVisibleCount(8);
-                }}
-                className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-[11px] uppercase tracking-wider transition-all ${
-                  activeCategory === cat
-                    ? "bg-black text-white font-medium"
-                    : "bg-neutral-100 text-neutral-600 hover:bg-neutral-200"
-                }`}
-              >
-                {cat}
-              </button>
+        <div className="sticky top-[53px] z-30 border-y border-border/40 bg-background/95 backdrop-blur-md">
+          <nav aria-label="Furniture collections" className="grid grid-cols-2 gap-2 px-4 pt-3">
+            <button onClick={() => selectMinimalCategory("Living Room")} aria-pressed={activeCategory === MINIMAL_COLLECTION}
+              className={`min-h-12 rounded px-2 py-3 text-[10px] uppercase tracking-[0.12em] transition-colors ${activeCategory === MINIMAL_COLLECTION ? "bg-neutral-800 text-[--gold]" : "text-muted-foreground"}`}>BESPOKE MINIMALIST</button>
+            <button onClick={() => { setActiveCategory("Living Room"); setMinimalCategory(null); setMobileVisibleCount(8); setPcPage(1); }} aria-pressed={activeCategory !== MINIMAL_COLLECTION}
+              className={`min-h-12 rounded px-2 py-3 text-[10px] uppercase tracking-[0.12em] transition-colors ${activeCategory !== MINIMAL_COLLECTION ? "bg-neutral-800 text-[--gold]" : "text-muted-foreground"}`}>Luxury Collection</button>
+          </nav>
+          <nav aria-label="Collection room categories" className="flex gap-2 overflow-x-auto px-4 py-3 scrollbar-none">
+            {(activeCategory === MINIMAL_COLLECTION ? MINIMAL_CATEGORIES : CATEGORIES.filter(category => (productsByCategory[category]?.length ?? 0) > 0)).map(category => (
+              <button key={category} onClick={() => { if (activeCategory === MINIMAL_COLLECTION) selectMinimalCategory(category); else { setActiveCategory(category); setMinimalCategory(null); setMobileVisibleCount(8); setPcPage(1); } }}
+                aria-pressed={activeCategory === MINIMAL_COLLECTION ? minimalCategory === category : activeCategory === category}
+                className={`whitespace-nowrap rounded px-3 py-2 text-[11px] transition-colors ${(activeCategory === MINIMAL_COLLECTION ? minimalCategory === category : activeCategory === category) ? "bg-neutral-800 text-foreground" : "text-muted-foreground hover:text-foreground"}`}>{category}</button>
             ))}
-            <button
-              onClick={() => selectMinimalCategory(null)}
-              aria-pressed={activeCategory === MINIMAL_COLLECTION}
-              className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-[11px] uppercase tracking-wider transition-all ${activeCategory === MINIMAL_COLLECTION ? "bg-black text-white font-medium" : "bg-neutral-100 text-neutral-600 hover:bg-neutral-200"}`}
-            >
-              {MINIMAL_COLLECTION}
-            </button>
-          </div>
-          {activeCategory === MINIMAL_COLLECTION && (
-            <nav aria-label="Bespoke Minimalist categories" className="flex gap-2 overflow-x-auto border-t border-neutral-100 px-5 py-3">
-              {MINIMAL_CATEGORIES.map(category => (
-                <button key={category} onClick={() => selectMinimalCategory(category)} aria-pressed={minimalCategory === category}
-                  className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-[11px] transition-colors ${minimalCategory === category ? "bg-black text-white" : "bg-neutral-100 text-neutral-600"}`}>
-                  {category}
-                </button>
-              ))}
-            </nav>
-          )}
-          <div className="flex items-center justify-between border-t border-neutral-100 px-5 py-2 text-[10px] uppercase tracking-widest text-neutral-400">
-            <span>Showing {currentProducts.length} Pieces</span>
-            <span>Tap to View Details</span>
+          </nav>
+          <div className="flex justify-between border-t border-border/30 px-5 py-2 text-[9px] uppercase tracking-widest text-muted-foreground">
+            <span>{currentProducts.length} Pieces</span><span>Tap to view details</span>
           </div>
         </div>
 
         <section className="p-4">
-          {currentProducts.length === 0 && <p className="py-12 text-center text-sm text-neutral-500">No pieces in this style yet. Please choose another style or category.</p>}
+          {currentProducts.length === 0 && <p className="py-12 text-center text-sm text-muted-foreground">No pieces in this style yet. Please choose another style or category.</p>}
           <div className="grid grid-cols-2 gap-x-3 gap-y-8">
             {mobileDisplayProducts.map((p) => (
               <div
@@ -459,10 +435,10 @@ function ProductsPage() {
                 </div>
 
                 <div className="mt-2.5 space-y-0.5">
-                  <h3 className="text-xs font-semibold text-neutral-900 truncate">
+                  <h3 className="text-xs font-semibold text-foreground truncate">
                     {p.name}
                   </h3>
-                  <p className="text-[10px] text-neutral-500 truncate">
+                  <p className="text-[10px] text-muted-foreground truncate">
                     {p.productType ?? p.desc ?? "Solid Beech Wood Frame"}
                   </p>
                   <div className="flex items-center justify-between pt-1">
@@ -482,7 +458,7 @@ function ProductsPage() {
             <div className="mt-10 mb-6 text-center">
               <button
                 onClick={() => setMobileVisibleCount((prev) => prev + 8)}
-                className="w-full border border-black py-3 text-xs uppercase tracking-[0.2em] font-medium text-black transition-colors active:bg-black active:text-white"
+                className="w-full border border-border/60 py-3 text-xs uppercase tracking-[0.2em] font-medium text-foreground transition-colors active:bg-neutral-800"
               >
                 Show More ({currentProducts.length - mobileVisibleCount} Remaining)
               </button>
@@ -533,7 +509,7 @@ function ProductsPage() {
               <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">
                 Foshan Production Base & Showroom
               </p>
-              <p className="text-[9px] uppercase tracking-[0.2em] text-neutral-500">
+              <p className="text-[9px] uppercase tracking-[0.2em] text-muted-foreground">
                 © 2026 FMANAR Maison — All rights reserved
               </p>
             </div>
@@ -579,9 +555,27 @@ function ProductsPage() {
           <div className="flex gap-12">
             <aside className="w-64 shrink-0">
               <div className="sticky top-32 space-y-6">
-                <div>
+                <div className="space-y-2">
+                  <button
+                    onClick={() => selectMinimalCategory(null)}
+                    aria-pressed={activeCategory === MINIMAL_COLLECTION && minimalCategory === null}
+                    className={`block w-full rounded px-3 py-3 text-left text-xs font-medium tracking-[0.12em] transition-colors ${activeCategory === MINIMAL_COLLECTION ? "bg-neutral-800 text-[--gold]" : "text-muted-foreground hover:text-foreground hover:bg-neutral-900/50"}`}
+                  >
+                    {MINIMAL_COLLECTION}
+                  </button>
+                  <nav aria-label="Bespoke Minimalist categories" className="mt-2 space-y-2 border-l border-border/30 pl-3">
+                    {MINIMAL_CATEGORIES.map(category => (
+                      <button key={category} onClick={() => selectMinimalCategory(category)}
+                        aria-pressed={activeCategory === MINIMAL_COLLECTION && minimalCategory === category}
+                        className={`block w-full rounded px-3 py-2 text-left text-sm transition-colors ${activeCategory === MINIMAL_COLLECTION && minimalCategory === category ? "bg-neutral-800 text-[--gold] font-medium" : "text-muted-foreground hover:text-foreground hover:bg-neutral-900/50"}`}>
+                        {category}
+                      </button>
+                    ))}
+                  </nav>
+                </div>
+                <div className="border-t border-border/30 pt-6">
                   <h3 className="text-xs uppercase tracking-[0.2em] text-[--gold] mb-4 font-semibold">
-                    Categories
+                    Luxury Collection
                   </h3>
                   <div className="space-y-2">
                     {CATEGORIES.map((cat) => (
@@ -602,24 +596,6 @@ function ProductsPage() {
                       </button>
                     ))}
                   </div>
-                </div>
-                <div className="border-t border-border/30 pt-6">
-                  <button
-                    onClick={() => selectMinimalCategory(null)}
-                    aria-pressed={activeCategory === MINIMAL_COLLECTION && minimalCategory === null}
-                    className={`block w-full rounded px-3 py-3 text-left text-xs font-medium tracking-[0.12em] transition-colors ${activeCategory === MINIMAL_COLLECTION ? "bg-neutral-800 text-[--gold]" : "text-muted-foreground hover:text-foreground hover:bg-neutral-900/50"}`}
-                  >
-                    {MINIMAL_COLLECTION}
-                  </button>
-                  <nav aria-label="Bespoke Minimalist categories" className="mt-2 space-y-2 border-l border-border/30 pl-3">
-                    {MINIMAL_CATEGORIES.map(category => (
-                      <button key={category} onClick={() => selectMinimalCategory(category)}
-                        aria-pressed={activeCategory === MINIMAL_COLLECTION && minimalCategory === category}
-                        className={`block w-full rounded px-3 py-2 text-left text-sm transition-colors ${activeCategory === MINIMAL_COLLECTION && minimalCategory === category ? "bg-neutral-800 text-[--gold] font-medium" : "text-muted-foreground hover:text-foreground hover:bg-neutral-900/50"}`}>
-                        {category}
-                      </button>
-                    ))}
-                  </nav>
                 </div>
               </div>
             </aside>
