@@ -7,7 +7,7 @@ const placeholder = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http
 function Image({ src = '', imageWidth = 720, alt, ...props }: Props) {
   const [attempt, setAttempt] = useState(0);
   const optimized = productImageUrl(src, imageWidth);
-  return <img {...props} alt={alt} decoding="async"
+  return <img {...props} alt={alt} decoding="async" referrerPolicy="no-referrer"
     src={attempt === 0 ? optimized : attempt === 1 ? src : placeholder}
     onError={() => setAttempt(current => Math.min(2, current + 1))} />;
 }

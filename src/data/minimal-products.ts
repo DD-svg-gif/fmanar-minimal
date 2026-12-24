@@ -1,8 +1,8 @@
 import catalog from './italian-minimal.json';
 
-// Set to the public Italian-Minimal folder URL after uploading the manifest.
-// Local preview can use public/minimal with the same six source directories.
-const base = (import.meta.env.VITE_MINIMAL_OSS_BASE_URL || '/minimal').replace(/\/+$/, '');
+// Public OSS assets uploaded for all six source directories.
+// Override with /minimal only when explicitly previewing local originals.
+const base = (import.meta.env.VITE_MINIMAL_OSS_BASE_URL || 'https://haiwaifmanarcp.oss-cn-hongkong.aliyuncs.com/Italian-Minimal').replace(/\/+$/, '');
 const imageUrl = (relative: string) => `${base}/${relative.split('/').map(encodeURIComponent).join('/')}`;
 
 export const minimalProducts = catalog.map(product => ({
