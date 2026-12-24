@@ -67,12 +67,19 @@ for (const [category, products] of Object.entries(legacyProductsByCategory)) {
 for (const product of minimalProducts) {
   (productsByCategory[product.category] ??= []).push(product);
 }
+const MINIMAL_COLLECTION = "BESPOKE MINIMALIST";
+productsByCategory[MINIMAL_COLLECTION] = minimalProducts;
 
 const CATEGORIES = ["Living Room", "Dining Room", "Bedroom", "Office Room", "Other"];
 const navLeft = ["Home", "Products"];
 const navRight = ["About us", "Contact us"];
 
 const categoryStories: Record<string, { kicker: string; title: string; desc: string }> = {
+  [MINIMAL_COLLECTION]: {
+    kicker: "Bespoke Minimalist Collection",
+    title: "BESPOKE MINIMALIST",
+    desc: "Explore our minimalist collection for living, dining, bedroom and study spaces, with considered storage and accent pieces. Contact our team for specifications and bespoke options.",
+  },
   "Living Room": {
     kicker: "Living & Seating Collection",
     title: "Italian Sofa Architecture",
@@ -105,20 +112,6 @@ function ProductsPage() {
   const [activeCategory, setActiveCategory] = useState<string>(initialCategory);
   const [mobileVisibleCount, setMobileVisibleCount] = useState(8);
   const [pcPage, setPcPage] = useState(1);
-  const [activeStyle, setActiveStyle] = useState("All Styles");
-  const changeStyle = (style: string) => {
-    setActiveStyle(style);
-    setMobileVisibleCount(8);
-    setPcPage(1);
-  };
-  const styleFilter = (mobile = false) => (
-    <label className={`flex items-center gap-3 text-xs ${mobile ? "text-neutral-600" : "text-muted-foreground"}`}>
-      <span>Style</span>
-      <select aria-label="Furniture style" value={activeStyle} onChange={e => changeStyle(e.target.value)} className={`min-w-0 rounded border px-3 py-2 ${mobile ? "border-neutral-200 bg-white text-black" : "border-border/40 bg-background text-foreground"}`}>
-        {["All Styles", "Luxury Collection", "Italian Minimal"].map(style => <option key={style} value={style}>{style}</option>)}
-      </select>
-    </label>
-  );
   const [menuOpen, setMenuOpen] = useState(false);
 
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
@@ -135,7 +128,7 @@ function ProductsPage() {
     }
   }, [search.category]);
 
-  const currentProducts = (productsByCategory[activeCategory] ?? []).filter(p => activeStyle === "All Styles" || p.style === activeStyle);
+  const currentProducts = productsByCategory[activeCategory] ?? [];
   const heroProduct = currentProducts[0] ?? {
     name: "Bespoke Collection",
     img: (productsByCategory[activeCategory] ?? [])[0]?.img ?? "",
@@ -388,8 +381,6 @@ function ProductsPage() {
           </p>
         </section>
 
-        <div className="px-5 py-3 border-b border-neutral-200">{styleFilter(true)}</div>
-
         <div className="sticky top-[53px] z-30 border-b border-neutral-200 bg-white/95 backdrop-blur-md">
           <div className="flex gap-2 overflow-x-auto px-5 py-3 scrollbar-none">
             {CATEGORIES.map((cat) => (
@@ -408,6 +399,13 @@ function ProductsPage() {
                 {cat}
               </button>
             ))}
+            <button
+              onClick={() => { setActiveCategory(MINIMAL_COLLECTION); setMobileVisibleCount(8); setPcPage(1); }}
+              aria-pressed={activeCategory === MINIMAL_COLLECTION}
+              className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-[11px] uppercase tracking-wider transition-all ${activeCategory === MINIMAL_COLLECTION ? "bg-black text-white font-medium" : "bg-neutral-100 text-neutral-600 hover:bg-neutral-200"}`}
+            >
+              {MINIMAL_COLLECTION}
+            </button>
           </div>
           <div className="flex items-center justify-between border-t border-neutral-100 px-5 py-2 text-[10px] uppercase tracking-widest text-neutral-400">
             <span>Showing {currentProducts.length} Pieces</span>
@@ -565,7 +563,6 @@ function ProductsPage() {
           <div className="flex gap-12">
             <aside className="w-64 shrink-0">
               <div className="sticky top-32 space-y-6">
-                {styleFilter()}
                 <div>
                   <h3 className="text-xs uppercase tracking-[0.2em] text-[--gold] mb-4 font-semibold">
                     Categories
@@ -588,6 +585,15 @@ function ProductsPage() {
                       </button>
                     ))}
                   </div>
+                </div>
+                <div className="border-t border-border/30 pt-6">
+                  <button
+                    onClick={() => { setActiveCategory(MINIMAL_COLLECTION); setPcPage(1); setMobileVisibleCount(8); }}
+                    aria-pressed={activeCategory === MINIMAL_COLLECTION}
+                    className={`block w-full rounded px-3 py-3 text-left text-xs font-medium tracking-[0.12em] transition-colors ${activeCategory === MINIMAL_COLLECTION ? "bg-neutral-800 text-[--gold]" : "text-muted-foreground hover:text-foreground hover:bg-neutral-900/50"}`}
+                  >
+                    {MINIMAL_COLLECTION}
+                  </button>
                 </div>
               </div>
             </aside>

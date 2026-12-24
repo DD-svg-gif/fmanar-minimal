@@ -9,9 +9,9 @@ export const minimalProducts = catalog.map(product => ({
   id: product.id,
   name: product.name,
   category: product.category,
-  style: product.style,
+  style: 'BESPOKE MINIMALIST',
   tag: 'NEW',
-  desc: 'Italian Minimal Collection · Contact us for specifications',
+  desc: 'BESPOKE MINIMALIST · Contact us for specifications',
   img: imageUrl(product.images[0]),
   images: product.images.map(imageUrl),
 }));
