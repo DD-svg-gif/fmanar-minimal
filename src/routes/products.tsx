@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { legacyProductsByCategory } from "@/data/legacy-products";
+import { productsByCategory, MINIMAL_COLLECTION } from "@/data/product-catalog";
 import { minimalProducts } from "@/data/minimal-products";
 import { ProductImage } from "@/components/ProductImage";
 
@@ -60,16 +60,6 @@ export function getProductImages(product: Product): string[] {
   }
   return [product.img];
 }
-
-const productsByCategory: Record<string, Product[]> = {};
-for (const [category, products] of Object.entries(legacyProductsByCategory)) {
-  productsByCategory[category] = products.map(p => ({ ...p, style: "Luxury Collection" }));
-}
-for (const product of minimalProducts) {
-  (productsByCategory[product.category] ??= []).push(product);
-}
-const MINIMAL_COLLECTION = "BESPOKE MINIMALIST";
-productsByCategory[MINIMAL_COLLECTION] = minimalProducts;
 
 const CATEGORIES = ["Living Room", "Dining Room", "Bedroom", "Office Room", "Other"];
 const MINIMAL_CATEGORIES = ["Living Room", "Dining Room", "Bedroom", "Office Room", "Lounge Chairs", "Other"];

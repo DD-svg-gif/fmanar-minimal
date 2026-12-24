@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { RequestInfo } from "@/components/RequestInfo";
+import { getCategoryProductCount } from "@/data/product-catalog";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -48,10 +49,10 @@ type Slide = {
 };
 
 const slides: Slide[] = [
-  { src: "/HOME/livingroom.jpg", label: "Living room", w: 1920, h: 1280 },
-  { src: "/HOME/diningroom.jpg", label: "Dining room", w: 1920, h: 1280 },
-  { src: "/HOME/bedroom.jpg", label: "Bedroom", w: 1920, h: 1280 },
-  { src: "/HOME/officeroom.jpg", label: "Office room", w: 1920, h: 1280 },
+  { src: "/HOME/livingroom.jpg", label: "Living room", w: 3936, h: 2214 },
+  { src: "/HOME/diningroom.jpg", label: "Dining room", w: 3936, h: 1761 },
+  { src: "/HOME/bedroom.jpg", label: "Bedroom", w: 6000, h: 2684 },
+  { src: "/HOME/officeroom.jpg", label: "Office room", w: 6000, h: 2684 },
 ];
 
 const navLeft = [
@@ -65,10 +66,10 @@ const navRight = [
 ];
 
 const CATEGORIES = [
-  { src: "/HOME/living1.jpg", label: "Living", count: "24 pieces", cat: "Living Room" },
-  { src: "/HOME/bed1.jpg", label: "Bedroom", count: "18 pieces", cat: "Bedroom" },
-  { src: "/HOME/dining1.jpg", label: "Dining", count: "21 pieces", cat: "Dining Room" },
-  { src: "/HOME/office1.jpg", label: "Office", count: "12 pieces", cat: "Office Room" },
+  { src: "/HOME/living1.jpg", label: "Living", cat: "Living Room" },
+  { src: "/HOME/bed1.jpg", label: "Bedroom", cat: "Bedroom" },
+  { src: "/HOME/dining1.jpg", label: "Dining", cat: "Dining Room" },
+  { src: "/HOME/office1.jpg", label: "Office", cat: "Office Room" },
 ];
 
 function HomePage() {
@@ -505,7 +506,7 @@ function HomePage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-6">
-                  <p className="text-[10px] uppercase tracking-[0.35em] text-[--gold]">{c.count}</p>
+                  <p className="text-[10px] uppercase tracking-[0.35em] text-[--gold]">{getCategoryProductCount(c.cat)} pieces</p>
                   <h3 className="mt-2 font-display text-3xl text-white">{c.label}</h3>
                   <span className="mt-3 inline-block text-[11px] uppercase tracking-[0.25em] text-white/70 transition group-hover:text-[--gold]">
                     Discover
