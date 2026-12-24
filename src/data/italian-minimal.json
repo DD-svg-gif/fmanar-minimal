@@ -1,0 +1,1754 @@
+[
+  {
+    "id": "minimal-客厅-Apollo Sofa",
+    "name": "Apollo Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Apollo Sofa1.jpg",
+      "客厅/Apollo Sofa2.jpg",
+      "客厅/Apollo Sofa3.jpg",
+      "客厅/Apollo Sofa4.jpg",
+      "客厅/Apollo Sofa5.jpg",
+      "客厅/Apollo Sofa6.jpg",
+      "客厅/Apollo Sofa7.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Bezier Sofa",
+    "name": "Bezier Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Bezier Sofa1.jpg",
+      "客厅/Bezier Sofa2.jpg",
+      "客厅/Bezier Sofa3.jpg",
+      "客厅/Bezier Sofa4.jpg",
+      "客厅/Bezier Sofa5.jpg",
+      "客厅/Bezier Sofa6.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Bloom Armchair",
+    "name": "Bloom Armchair",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Bloom Armchair1.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Bloom Sofa",
+    "name": "Bloom Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Bloom Sofa1.jpg",
+      "客厅/Bloom Sofa2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Blow Up Sofa",
+    "name": "Blow Up Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Blow Up Sofa1.jpg",
+      "客厅/Blow Up Sofa2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Camelot Sofa",
+    "name": "Camelot Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Camelot Sofa1.jpg",
+      "客厅/Camelot Sofa2.jpg",
+      "客厅/Camelot Sofa3.jpg",
+      "客厅/Camelot Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Cloud Sofa",
+    "name": "Cloud Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Cloud Sofa1.jpg",
+      "客厅/Cloud Sofa2.jpg",
+      "客厅/Cloud Sofa3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Cocun Sofa",
+    "name": "Cocun Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Cocun Sofa1.jpg",
+      "客厅/Cocun Sofa2.jpg",
+      "客厅/Cocun Sofa3.jpg",
+      "客厅/Cocun Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Connery Sofa",
+    "name": "Connery Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Connery  Sofa1.jpg",
+      "客厅/Connery  Sofa2.jpg",
+      "客厅/Connery  Sofa3.jpg",
+      "客厅/Connery  Sofa4.jpg",
+      "客厅/Connery  Sofa5.jpg",
+      "客厅/Connery  Sofa7.jpg",
+      "客厅/Connery  Sofa8.jpg",
+      "客厅/Connery  Sofa9.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Corsetto Armchair",
+    "name": "Corsetto Armchair",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Corsetto Armchair1.jpg",
+      "客厅/Corsetto Armchair2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Coupe Sofa",
+    "name": "Coupe Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Coupe Sofa1.jpg",
+      "客厅/Coupe Sofa2.jpg",
+      "客厅/Coupe Sofa3.jpg",
+      "客厅/Coupe Sofa4.jpg",
+      "客厅/Coupe Sofa5.jpg",
+      "客厅/Coupe Sofa6.jpg",
+      "客厅/Coupe Sofa7.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Daiki Armchair",
+    "name": "Daiki Armchair",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Daiki Armchair 1.jpg",
+      "客厅/Daiki Armchair 2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Duna Sofa",
+    "name": "Duna Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Duna Sofa1.jpg",
+      "客厅/Duna Sofa2.jpg",
+      "客厅/Duna Sofa3.jpg",
+      "客厅/Duna Sofa4.jpg",
+      "客厅/Duna Sofa5.jpg",
+      "客厅/Duna Sofa6.jpg",
+      "客厅/Duna Sofa7.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Eames Lounge Chair",
+    "name": "Eames Lounge Chair",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Eames Lounge Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Edmond Sofa",
+    "name": "Edmond Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Edmond Sofa1.jpg",
+      "客厅/Edmond Sofa2.jpg",
+      "客厅/Edmond Sofa3.jpg",
+      "客厅/Edmond Sofa4.jpg",
+      "客厅/Edmond Sofa5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Emile Sofa",
+    "name": "Emile Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Emile Sofa1.jpg",
+      "客厅/Emile Sofa2.jpg",
+      "客厅/Emile Sofa3.jpg",
+      "客厅/Emile Sofa4.jpg",
+      "客厅/Emile Sofa5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Ernest Sofa",
+    "name": "Ernest Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Ernest Sofa1.jpg",
+      "客厅/Ernest Sofa2.jpg",
+      "客厅/Ernest Sofa3.jpg",
+      "客厅/Ernest Sofa4.jpg",
+      "客厅/Ernest Sofa5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-F-Affair Sofa",
+    "name": "F-Affair Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/F-Affair Sofa1.jpg",
+      "客厅/F-Affair Sofa2.jpg",
+      "客厅/F-Affair Sofa3.jpg",
+      "客厅/F-Affair Sofa4.jpg",
+      "客厅/F-Affair Sofa5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Five Sofa",
+    "name": "Five Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Five Sofa1.jpg",
+      "客厅/Five Sofa2.jpg",
+      "客厅/Five Sofa3.jpg",
+      "客厅/Five Sofa4.jpg",
+      "客厅/Five Sofa5.jpg",
+      "客厅/Five Sofa6.jpg",
+      "客厅/Five Sofa7.jpg",
+      "客厅/Five Sofa8.jpg",
+      "客厅/Five Sofa9.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Frau Parka Sofa",
+    "name": "Frau Parka Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Frau Parka Sofa1.jpg",
+      "客厅/Frau Parka Sofa2.jpg",
+      "客厅/Frau Parka Sofa3.jpg",
+      "客厅/Frau Parka Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Freeman Sofa",
+    "name": "Freeman Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Freeman Sofa1.jpg",
+      "客厅/Freeman Sofa2.jpg",
+      "客厅/Freeman Sofa3.jpg",
+      "客厅/Freeman Sofa4.jpg",
+      "客厅/Freeman Sofa5.jpg",
+      "客厅/Freeman Sofa6.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Fun Sofa",
+    "name": "Fun Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Fun Sofa1.jpg",
+      "客厅/Fun Sofa2.jpg",
+      "客厅/Fun Sofa3.jpg",
+      "客厅/Fun Sofa4.jpg",
+      "客厅/Fun Sofa5.jpg",
+      "客厅/Fun Sofa6.jpg",
+      "客厅/Fun Sofa7.jpg",
+      "客厅/Fun Sofa8.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Gio Sofa",
+    "name": "Gio Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Gio  Sofa1.jpg",
+      "客厅/Gio  Sofa2.jpg",
+      "客厅/Gio  Sofa3.jpg",
+      "客厅/Gio  Sofa4.jpg",
+      "客厅/Gio  Sofa5.jpg",
+      "客厅/Gio  Sofa6.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Horizonte Sofa",
+    "name": "Horizonte Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Horizonte Sofa1.jpg",
+      "客厅/Horizonte Sofa2.jpg",
+      "客厅/Horizonte Sofa3 .jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Julian Sofa",
+    "name": "Julian Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Julian Sofa01.jpg",
+      "客厅/Julian Sofa02.jpg",
+      "客厅/Julian Sofa03.jpg",
+      "客厅/Julian Sofa04.jpg",
+      "客厅/Julian Sofa05.jpg",
+      "客厅/Julian Sofa06.jpg",
+      "客厅/Julian Sofa07.jpg",
+      "客厅/Julian Sofa08.jpg",
+      "客厅/Julian Sofa09.jpg",
+      "客厅/Julian Sofa10.jpg",
+      "客厅/Julian Sofa11.jpg",
+      "客厅/Julian Sofa12.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Largo Sofa",
+    "name": "Largo Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Largo Sofa1.jpg",
+      "客厅/Largo Sofa2.jpg",
+      "客厅/Largo Sofa3.jpg",
+      "客厅/Largo Sofa4.jpg",
+      "客厅/Largo Sofa5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Lars Sofa",
+    "name": "Lars Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Lars Sofa.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Later Sofa",
+    "name": "Later Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Later Sofa1.jpg",
+      "客厅/Later Sofa2.jpg",
+      "客厅/Later Sofa3.jpg",
+      "客厅/Later Sofa4.jpg",
+      "客厅/Later Sofa5.jpg",
+      "客厅/Later Sofa6.jpg",
+      "客厅/Later Sofa7.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Lawrence Clan Sofa",
+    "name": "Lawrence Clan Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Lawrence Clan Sofa1.jpg",
+      "客厅/Lawrence Clan Sofa2.jpg",
+      "客厅/Lawrence Clan Sofa3.jpg",
+      "客厅/Lawrence Clan Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Lia Armchair",
+    "name": "Lia Armchair",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Lia Armchair1.jpg",
+      "客厅/Lia Armchair2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Ligne Roset Togo Sofa",
+    "name": "Ligne Roset Togo Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Ligne Roset Togo Sofa1.jpg",
+      "客厅/Ligne Roset Togo Sofa2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Lilliam Armchair",
+    "name": "Lilliam Armchair",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Lilliam Armchair1.jpg",
+      "客厅/Lilliam Armchair2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Mattia Sofa",
+    "name": "Mattia Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Mattia Sofa1.jpg",
+      "客厅/Mattia Sofa2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Monk Armchair",
+    "name": "Monk Armchair",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Monk Armchair1.jpg",
+      "客厅/Monk Armchair2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Octave Sofa",
+    "name": "Octave Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Octave Sofa1.jpg",
+      "客厅/Octave Sofa2.jpg",
+      "客厅/Octave Sofa3.jpg",
+      "客厅/Octave Sofa4.jpg",
+      "客厅/Octave Sofa5.jpg",
+      "客厅/Octave Sofa6.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-On the Rocks Sofa",
+    "name": "On the Rocks Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/On the Rocks Sofa1.jpg",
+      "客厅/On the Rocks Sofa2.jpg",
+      "客厅/On the Rocks Sofa3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Pattie Lounge Chair",
+    "name": "Pattie Lounge Chair",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Pattie Lounge Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Pebble Rubble Sofa",
+    "name": "Pebble Rubble Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Pebble Rubble Sofa1.jpg",
+      "客厅/Pebble Rubble Sofa2.jpg",
+      "客厅/Pebble Rubble Sofa3.jpg",
+      "客厅/Pebble Rubble Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Peekasit Sofa",
+    "name": "Peekasit Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Peekasit Sofa1.jpg",
+      "客厅/Peekasit Sofa2.jpg",
+      "客厅/Peekasit Sofa3.jpg",
+      "客厅/Peekasit Sofa4.jpg",
+      "客厅/Peekasit Sofa5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Perry Sofa",
+    "name": "Perry Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Perry Sofa1.jpg",
+      "客厅/Perry Sofa2.jpg",
+      "客厅/Perry Sofa3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Ploum Sofa",
+    "name": "Ploum Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Ploum Sofa.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Ponte Sofa",
+    "name": "Ponte Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Ponte Sofa1.jpg",
+      "客厅/Ponte Sofa2.jpg",
+      "客厅/Ponte Sofa3.jpg",
+      "客厅/Ponte Sofa4.jpg",
+      "客厅/Ponte Sofa5.jpg",
+      "客厅/Ponte Sofa6.jpg",
+      "客厅/Ponte Sofa7.jpg",
+      "客厅/Ponte Sofa8.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Ruffle Safa",
+    "name": "Ruffle Safa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Ruffle Safa1.jpg",
+      "客厅/Ruffle Safa2.jpg",
+      "客厅/Ruffle Safa3.jpg",
+      "客厅/Ruffle Safa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Saint-Germain Safa",
+    "name": "Saint-Germain Safa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Saint-Germain Safa1.jpg",
+      "客厅/Saint-Germain Safa2.jpg",
+      "客厅/Saint-Germain Safa3.jpg",
+      "客厅/Saint-Germain Safa5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Segno Sofa",
+    "name": "Segno Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Segno Sofa1.jpg",
+      "客厅/Segno Sofa2.jpg",
+      "客厅/Segno Sofa3.jpg",
+      "客厅/Segno Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Sella Sofa",
+    "name": "Sella Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Sella Sofa1.jpg",
+      "客厅/Sella Sofa2.jpg",
+      "客厅/Sella Sofa3.jpg",
+      "客厅/Sella Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Softcase Sofa",
+    "name": "Softcase Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Softcase Sofa1.jpg",
+      "客厅/Softcase Sofa2.jpg",
+      "客厅/Softcase Sofa3.jpg",
+      "客厅/Softcase Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Soho Sofa",
+    "name": "Soho Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Soho Sofa1.jpg",
+      "客厅/Soho Sofa2.jpg",
+      "客厅/Soho Sofa3.jpg",
+      "客厅/Soho Sofa4.jpg",
+      "客厅/Soho Sofa5.jpg",
+      "客厅/Soho Sofa6.jpg",
+      "客厅/Soho Sofa7.jpg",
+      "客厅/Soho Sofa9.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Standard Sofa",
+    "name": "Standard Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Standard Sofa1.jpg",
+      "客厅/Standard Sofa2.jpg",
+      "客厅/Standard Sofa3.jpg",
+      "客厅/Standard Sofa4.jpg",
+      "客厅/Standard Sofa5.jpg",
+      "客厅/Standard Sofa6.jpg",
+      "客厅/Standard Sofa7.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Supermoon Sofa",
+    "name": "Supermoon Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Supermoon Sofa1.jpg",
+      "客厅/Supermoon Sofa2.jpg",
+      "客厅/Supermoon Sofa3.jpg",
+      "客厅/Supermoon Sofa4.jpg",
+      "客厅/Supermoon Sofa5.jpg",
+      "客厅/Supermoon Sofa6.jpg",
+      "客厅/Supermoon Sofa7.jpg",
+      "客厅/Supermoon Sofa8.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Terminal chaise",
+    "name": "Terminal chaise",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Terminal chaise.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Torii Bold Sofa",
+    "name": "Torii Bold Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Torii Bold Sofa1.jpg",
+      "客厅/Torii Bold Sofa2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Totu Sofa",
+    "name": "Totu Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Totu Sofa1.jpg",
+      "客厅/Totu Sofa2.jpg",
+      "客厅/Totu Sofa3.jpg",
+      "客厅/Totu Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Vello Lounge Chair",
+    "name": "Vello Lounge Chair",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Vello Lounge Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Welcome Sofa",
+    "name": "Welcome Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Welcome Sofa1.jpg",
+      "客厅/Welcome Sofa2.jpg",
+      "客厅/Welcome Sofa3.jpg",
+      "客厅/Welcome Sofa4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Westside Sofa",
+    "name": "Westside Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Westside Sofa1.jpg",
+      "客厅/Westside Sofa2.jpg",
+      "客厅/Westside Sofa3.jpg",
+      "客厅/Westside Sofa4.jpg",
+      "客厅/Westside Sofa5.jpg",
+      "客厅/Westside Sofa6.jpg"
+    ]
+  },
+  {
+    "id": "minimal-客厅-Yves Sofa",
+    "name": "Yves Sofa",
+    "category": "Living Room",
+    "style": "Italian Minimal",
+    "images": [
+      "客厅/Yves Sofa1.jpg",
+      "客厅/Yves Sofa2.jpg",
+      "客厅/Yves Sofa3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Morgan Marble Table",
+    "name": "Morgan Marble Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/ Morgan Marble Table 1.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-1919 Cigar Chair",
+    "name": "1919 Cigar Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/1919 Cigar Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Alvea Sideboard",
+    "name": "Alvea Sideboard",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Alvea Sideboard.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Annabelle Chair",
+    "name": "Annabelle Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Annabelle Chair1.jpg",
+      "餐厅/Annabelle Chair2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Arches Legs Table",
+    "name": "Arches Legs Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Arches Legs Table1.jpg",
+      "餐厅/Arches Legs Table2.jpg",
+      "餐厅/Arches Legs Table3.jpg",
+      "餐厅/Arches Legs Table4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Archibald Chair",
+    "name": "Archibald Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Archibald Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Cassina Caprice Bar",
+    "name": "Cassina Caprice Bar",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Cassina Caprice Bar 1.jpg",
+      "餐厅/Cassina Caprice Bar 2.jpg",
+      "餐厅/Cassina Caprice Bar 3.jpg",
+      "餐厅/Cassina Caprice Bar 4.jpg",
+      "餐厅/Cassina Caprice Bar 5.jpg",
+      "餐厅/Cassina Caprice Bar 6.jpg",
+      "餐厅/Cassina Caprice Bar 7.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Cleo Table",
+    "name": "Cleo Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Cleo Table1.jpg",
+      "餐厅/Cleo Table2.jpg",
+      "餐厅/Cleo Table3.jpg",
+      "餐厅/Cleo Table4.jpg",
+      "餐厅/Cleo Table5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Curve Dining Table",
+    "name": "Curve Dining Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Curve Dining Table 1.jpg",
+      "餐厅/Curve Dining Table 2.jpg",
+      "餐厅/Curve Dining Table 3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-DesireeChair",
+    "name": "DesireeChair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/DesireeChair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Eclissi Sideboard",
+    "name": "Eclissi Sideboard",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Eclissi Sideboard1.jpg",
+      "餐厅/Eclissi Sideboard2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Emmi Chair",
+    "name": "Emmi Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Emmi Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Filotto Billiard Table",
+    "name": "Filotto Billiard Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Filotto Billiard Table 1.jpg",
+      "餐厅/Filotto Billiard Table 2.jpg",
+      "餐厅/Filotto Billiard Table 3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Ford Table",
+    "name": "Ford Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Ford Table1.jpg",
+      "餐厅/Ford Table2.jpg",
+      "餐厅/Ford Table3.jpg",
+      "餐厅/Ford Table4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Guscio Chair",
+    "name": "Guscio Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Guscio Chair1.jpg",
+      "餐厅/Guscio Chair2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Haller Sideboard",
+    "name": "Haller Sideboard",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Haller Sideboard.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Harlowe Tea Table",
+    "name": "Harlowe Tea Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Harlowe Tea Table 1.jpg",
+      "餐厅/Harlowe Tea Table 2.jpg",
+      "餐厅/Harlowe Tea Table 3.jpg",
+      "餐厅/Harlowe Tea Table 4.jpg",
+      "餐厅/Harlowe Tea Table 5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Hayama Console Table",
+    "name": "Hayama Console Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Hayama Console Table.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Kiru Table",
+    "name": "Kiru Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Kiru Table1.jpg",
+      "餐厅/Kiru Table2.jpg",
+      "餐厅/Kiru Table3.jpg",
+      "餐厅/Kiru Table4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-La Mamma Chair",
+    "name": "La Mamma Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/La Mamma Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Laurel Chair",
+    "name": "Laurel Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Laurel Chair1.jpg",
+      "餐厅/Laurel Chair2.jpg",
+      "餐厅/Laurel Chair3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Le Club Chair",
+    "name": "Le Club Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Le Club Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Little Horse Chair",
+    "name": "Little Horse Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Little Horse Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Logan sideboard",
+    "name": "Logan sideboard",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Logan sideboard.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Lunar Table",
+    "name": "Lunar Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Lunar Table1.jpg",
+      "餐厅/Lunar Table2.jpg",
+      "餐厅/Lunar Table3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Mad King Chair",
+    "name": "Mad King Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Mad King Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Marvin Table",
+    "name": "Marvin Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Marvin Table 1.jpg",
+      "餐厅/Marvin Table 2.jpg",
+      "餐厅/Marvin Table 3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Mesa Due Table",
+    "name": "Mesa Due Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Mesa Due Table 1.jpg",
+      "餐厅/Mesa Due Table 2.jpg",
+      "餐厅/Mesa Due Table 3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Milano Chair",
+    "name": "Milano Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Milano Chair1.jpg",
+      "餐厅/Milano Chair2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Minotti KendallChair",
+    "name": "Minotti KendallChair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Minotti KendallChair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Nepal Chair",
+    "name": "Nepal Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Nepal Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Nico's Table",
+    "name": "Nico's Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Nico's Table 1.jpg",
+      "餐厅/Nico's Table 2.jpg",
+      "餐厅/Nico's Table 3.jpg",
+      "餐厅/Nico's Table 4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Sengu Table",
+    "name": "Sengu Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Sengu Table 1.jpg",
+      "餐厅/Sengu Table 2.jpg",
+      "餐厅/Sengu Table 3.jpg",
+      "餐厅/Sengu Table 4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Sigillo FF Table",
+    "name": "Sigillo FF Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Sigillo FF Table1.jpg",
+      "餐厅/Sigillo FF Table2.jpg",
+      "餐厅/Sigillo FF Table3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Thayl Table",
+    "name": "Thayl Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Thayl Table 1.jpg",
+      "餐厅/Thayl Table 2.jpg",
+      "餐厅/Thayl Table 3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Totu Table",
+    "name": "Totu Table",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Totu Table1.jpg",
+      "餐厅/Totu Table2.jpg",
+      "餐厅/Totu Table3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Welcome Chair",
+    "name": "Welcome Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Welcome Chair1.jpg",
+      "餐厅/Welcome Chair2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-餐厅-Zebrano Chair",
+    "name": "Zebrano Chair",
+    "category": "Dining Room",
+    "style": "Italian Minimal",
+    "images": [
+      "餐厅/Zebrano Chair.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Aldgate Bed",
+    "name": "Aldgate Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/ Aldgate Bed1.jpg",
+      "卧室/ Aldgate Bed2.jpg",
+      "卧室/ Aldgate Bed3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Abbraccio Bed",
+    "name": "Abbraccio Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Abbraccio Bed1.jpg",
+      "卧室/Abbraccio Bed2.jpg",
+      "卧室/Abbraccio Bed3.jpg",
+      "卧室/Abbraccio Bed4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Archibald Bed",
+    "name": "Archibald Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Archibald Bed1.jpg",
+      "卧室/Archibald Bed2.jpg",
+      "卧室/Archibald Bed3.jpg",
+      "卧室/Archibald Bed4.jpg",
+      "卧室/Archibald Bed5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Clip Bed",
+    "name": "Clip Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Clip Bed1.jpg",
+      "卧室/Clip Bed2.jpg",
+      "卧室/Clip Bed3.jpg",
+      "卧室/Clip Bed4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Clouds Bed",
+    "name": "Clouds Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Clouds Bed1.jpg",
+      "卧室/Clouds Bed2.jpg",
+      "卧室/Clouds Bed3.jpg",
+      "卧室/Clouds Bed4.jpg",
+      "卧室/Clouds Bed5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Cornice Bed",
+    "name": "Cornice Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Cornice Bed1.jpg",
+      "卧室/Cornice Bed2.jpg",
+      "卧室/Cornice Bed3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Delano Bed",
+    "name": "Delano Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Delano Bed1.jpg",
+      "卧室/Delano Bed2.jpg",
+      "卧室/Delano Bed3.jpg",
+      "卧室/Delano Bed4.jpg",
+      "卧室/Delano Bed5.jpg",
+      "卧室/Delano Bed6.jpg",
+      "卧室/Delano Bed7.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Fun Bed",
+    "name": "Fun Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Fun Bed1.jpg",
+      "卧室/Fun Bed2.jpg",
+      "卧室/Fun Bed3.jpg",
+      "卧室/Fun Bed4.jpg",
+      "卧室/Fun Bed5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Gaspra Bed",
+    "name": "Gaspra Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Gaspra Bed 1.jpg",
+      "卧室/Gaspra Bed 2.jpg",
+      "卧室/Gaspra Bed 3.jpg",
+      "卧室/Gaspra Bed 4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Jason Bed",
+    "name": "Jason Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Jason Bed 1.jpg",
+      "卧室/Jason Bed 2.jpg",
+      "卧室/Jason Bed 3.jpg",
+      "卧室/Jason Bed 4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-John John Bed",
+    "name": "John John Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/John John Bed 1.jpg",
+      "卧室/John John Bed 2.jpg",
+      "卧室/John John Bed 3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-LOV Vanity Table",
+    "name": "LOV Vanity Table",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/LOV Vanity Table 1.jpg",
+      "卧室/LOV Vanity Table 2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Maggio Chest of Drawers",
+    "name": "Maggio Chest of Drawers",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Maggio Chest of Drawers.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Mamy Blue Bed",
+    "name": "Mamy Blue Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Mamy Blue Bed1.jpg",
+      "卧室/Mamy Blue Bed2.jpg",
+      "卧室/Mamy Blue Bed3.jpg",
+      "卧室/Mamy Blue Bed4.jpg",
+      "卧室/Mamy Blue Bed5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-MASTER XL Bed",
+    "name": "MASTER XL Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/MASTER XL Bed1.jpg",
+      "卧室/MASTER XL Bed2.jpg",
+      "卧室/MASTER XL Bed3.jpg",
+      "卧室/MASTER XL Bed4.jpg",
+      "卧室/MASTER XL Bed5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Mathieu Vanity",
+    "name": "Mathieu Vanity",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Mathieu Vanity.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Mayfair Dream Bed",
+    "name": "Mayfair Dream Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Mayfair Dream Bed1.jpg",
+      "卧室/Mayfair Dream Bed2.jpg",
+      "卧室/Mayfair Dream Bed3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Nota Bed",
+    "name": "Nota Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Nota Bed1.jpg",
+      "卧室/Nota Bed2.jpg",
+      "卧室/Nota Bed3.jpg",
+      "卧室/Nota Bed4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Peekasleep Bed",
+    "name": "Peekasleep Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Peekasleep Bed1.jpg",
+      "卧室/Peekasleep Bed2.jpg",
+      "卧室/Peekasleep Bed3.jpg",
+      "卧室/Peekasleep Bed4.jpg",
+      "卧室/Peekasleep Bed5.jpg",
+      "卧室/Peekasleep Bed6.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Pirouette Chest of Drawers",
+    "name": "Pirouette Chest of Drawers",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Pirouette Chest of Drawers1.jpg",
+      "卧室/Pirouette Chest of Drawers2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Riflesso Vanity",
+    "name": "Riflesso Vanity",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Riflesso Vanity.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Ruffle Bed",
+    "name": "Ruffle Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Ruffle Bed1.jpg",
+      "卧室/Ruffle Bed2.jpg",
+      "卧室/Ruffle Bed3.jpg",
+      "卧室/Ruffle Bed4.jpg",
+      "卧室/Ruffle Bed5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Scrigno Vanity",
+    "name": "Scrigno Vanity",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Scrigno Vanity.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Spencer Bed",
+    "name": "Spencer Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Spencer Bed1.jpg",
+      "卧室/Spencer Bed2.jpg",
+      "卧室/Spencer Bed3.jpg",
+      "卧室/Spencer Bed4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Tatlin-Cover Bed",
+    "name": "Tatlin-Cover Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Tatlin-Cover Bed 1.jpg",
+      "卧室/Tatlin-Cover Bed 2.jpg",
+      "卧室/Tatlin-Cover Bed 3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Theo Bed",
+    "name": "Theo Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Theo Bed1.jpg",
+      "卧室/Theo Bed2.jpg",
+      "卧室/Theo Bed3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Tibeau Bed",
+    "name": "Tibeau Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Tibeau Bed1.jpg",
+      "卧室/Tibeau Bed2.jpg",
+      "卧室/Tibeau Bed3.jpg",
+      "卧室/Tibeau Bed4.jpg",
+      "卧室/Tibeau Bed5.jpg",
+      "卧室/Tibeau Bed6.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Totu Bed",
+    "name": "Totu Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Totu Bed1.jpg",
+      "卧室/Totu Bed2.jpg",
+      "卧室/Totu Bed3.jpg",
+      "卧室/Totu Bed4.jpg",
+      "卧室/Totu Bed5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Volage Bed",
+    "name": "Volage Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Volage Bed1.jpg",
+      "卧室/Volage Bed2.jpg",
+      "卧室/Volage Bed3.jpg",
+      "卧室/Volage Bed4.jpg",
+      "卧室/Volage Bed5.jpg"
+    ]
+  },
+  {
+    "id": "minimal-卧室-Yume Bed",
+    "name": "Yume Bed",
+    "category": "Bedroom",
+    "style": "Italian Minimal",
+    "images": [
+      "卧室/Yume Bed1.jpg",
+      "卧室/Yume Bed2.jpg",
+      "卧室/Yume Bed3.jpg",
+      "卧室/Yume Bed4.jpg",
+      "卧室/Yume Bed5.jpg",
+      "卧室/Yume Bed6.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Adrien Desk",
+    "name": "Adrien Desk",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/ Adrien Desk1.jpg",
+      "书房/ Adrien Desk2.jpg",
+      "书房/ Adrien Desk3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Albero GFF100 Bookcase",
+    "name": "Albero GFF100 Bookcase",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Albero GFF100 Bookcase.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Ephir Desk",
+    "name": "Ephir Desk",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Ephir Desk 1.jpg",
+      "书房/Ephir Desk 2.jpg",
+      "书房/Ephir Desk 3.jpg",
+      "书房/Ephir Desk 4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Gabriele Desk",
+    "name": "Gabriele Desk",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Gabriele Desk 1.jpg",
+      "书房/Gabriele Desk 2.jpg",
+      "书房/Gabriele Desk 3.jpg",
+      "书房/Gabriele Desk 4.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Haller Modular Unit",
+    "name": "Haller Modular Unit",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Haller Modular Unit.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Jack b、Bookcase",
+    "name": "Jack b、Bookcase",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Jack b、Bookcase.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Nuvola Rossa Bookshelf",
+    "name": "Nuvola Rossa Bookshelf",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Nuvola Rossa Bookshelf.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Oryxa Angular Wooden Book Tower",
+    "name": "Oryxa Angular Wooden Book Tower",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Oryxa Angular Wooden Book Tower1.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Taglio Desk",
+    "name": "Taglio Desk",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Taglio Desk1.jpg",
+      "书房/Taglio Desk2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Tasca Desk",
+    "name": "Tasca Desk",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Tasca Desk1.jpg",
+      "书房/Tasca Desk2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-书房-Trust Desk",
+    "name": "Trust Desk",
+    "category": "Office Room",
+    "style": "Italian Minimal",
+    "images": [
+      "书房/Trust Desk 1.jpg",
+      "书房/Trust Desk 2.jpg",
+      "书房/Trust Desk 3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Ala Cabinet",
+    "name": "Ala Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Ala Cabinet 1.jpg",
+      "其他/Ala Cabinet 2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Aliante Cabinet",
+    "name": "Aliante Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Aliante Cabinet 1.jpg",
+      "其他/Aliante Cabinet 2.jpg",
+      "其他/Aliante Cabinet 3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Boutique Alta Cabinet",
+    "name": "Boutique Alta Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Boutique Alta Cabinet 1.jpg",
+      "其他/Boutique Alta Cabinet 2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Cannes Rotating Cabinets",
+    "name": "Cannes Rotating Cabinets",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Cannes Rotating Cabinets.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Efo Cabinet",
+    "name": "Efo Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Efo Cabinet1.jpg",
+      "其他/Efo Cabinet2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Fidelio Notte Cabinet",
+    "name": "Fidelio Notte Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Fidelio Notte Cabinet1.jpg",
+      "其他/Fidelio Notte Cabinet2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Kelly",
+    "name": "Kelly",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Kelly.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Marble Bridge Console",
+    "name": "Marble Bridge Console",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Marble Bridge Console.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Margaret",
+    "name": "Margaret",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Margaret.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Mirage Cabinet",
+    "name": "Mirage Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Mirage Cabinet.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Nuage 书架",
+    "name": "Nuage 书架",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Nuage 书架.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-OroThe tall cabinet",
+    "name": "OroThe tall cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/OroThe tall cabinet 1.jpg",
+      "其他/OroThe tall cabinet 2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Panda Pouf",
+    "name": "Panda Pouf",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Panda Pouf.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Pilotis Console",
+    "name": "Pilotis Console",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Pilotis Console.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Ren Floor mirror",
+    "name": "Ren Floor mirror",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Ren Floor mirror1.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Selbit Cabinet",
+    "name": "Selbit Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Selbit Cabinet1.jpg",
+      "其他/Selbit Cabinet2.jpg",
+      "其他/Selbit Cabinet3.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Selbit Patchwork Cabinet",
+    "name": "Selbit Patchwork Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Selbit Patchwork  Cabinet1.jpg",
+      "其他/Selbit Patchwork  Cabinet2.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Self up Cabinet",
+    "name": "Self up Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Self up Cabinet.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Tiretto Cabinet",
+    "name": "Tiretto Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Tiretto Cabinet1.jpg"
+    ]
+  },
+  {
+    "id": "minimal-其他-Vela Cabinet",
+    "name": "Vela Cabinet",
+    "category": "Other",
+    "style": "Italian Minimal",
+    "images": [
+      "其他/Vela Cabinet.jpg"
+    ]
+  }
+]
