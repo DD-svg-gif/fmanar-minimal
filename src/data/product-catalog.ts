@@ -9,4 +9,6 @@ for (const [category, products] of Object.entries(legacyProductsByCategory)) {
 export const MINIMAL_COLLECTION = 'BESPOKE MINIMALIST';
 productsByCategory[MINIMAL_COLLECTION] = minimalProducts;
 
-export const getCategoryProductCount = (category: string) => productsByCategory[category]?.length ?? 0;
+export const getCategoryProductCount = (category: string) =>
+  (legacyProductsByCategory[category]?.length ?? 0) +
+  minimalProducts.filter(product => product.category === category).length;

@@ -452,12 +452,12 @@ function HomePage() {
 
         {/* 4. 原版 PC 端 Feature Sofa 特写模块 */}
         <section className="grid grid-cols-1 items-center gap-12 border-t border-border/40 px-8 py-24 md:grid-cols-2 md:gap-20 md:px-20">
-          <div className="relative aspect-[4/5] overflow-hidden bg-black">
+          <div className="relative aspect-[4/5] overflow-hidden bg-background">
             <img
-              src="/HOME/Babylon Rack Circle sofa.png"
+              src="/HOME/featured-sofa-transparent.png"
               alt="Babylon Rack Circle sofa"
               loading="lazy"
-              className="h-full w-full object-cover"
+              className="h-full w-full object-contain"
             />
           </div>
           <div>
