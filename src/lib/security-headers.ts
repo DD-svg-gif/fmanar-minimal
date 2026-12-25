@@ -8,8 +8,10 @@
 const SELF = "'self'";
 
 // Hosts the site legitimately needs.
-const SCRIPT_HOSTS = ["https://*.lovable.app", "https://*.lovable.dev", "https://*.gpteng.co"];
+const SCRIPT_HOSTS = ["https://*.lovable.app", "https://*.lovable.dev", "https://*.gpteng.co", "https://*.clarity.ms"];
 const CONNECT_HOSTS = [
+  "https://*.clarity.ms",
+  "https://*.bing.com",
   "https://*.supabase.co",
   "https://*.lovable.app",
   "https://*.lovable.dev",
