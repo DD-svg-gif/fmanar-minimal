@@ -2,9 +2,9 @@ import { Link } from '@tanstack/react-router';
 import { useEffect, useRef, useState } from 'react';
 
 const slides = [
-  { src: '/HOME/Mxinpin.JPG', title: 'The Living Collection 2026', category: 'Living Room', link: 'Discover the collection' },
+  { src: '/HOME/mobile-living.jpg', title: 'The Living Collection 2026', category: 'Living Room', link: 'Discover the collection' },
   { src: '/HOME/Mcanzhuo.JPG', title: 'Living & Dining', category: 'Dining Room', link: 'Explore dining products' },
-  { src: '/PRODUCTS/bedroom/Gesu%20Bed.JPG', title: 'Bedroom Suite', category: 'Bedroom', link: 'Explore bedroom products' },
+  { src: '/HOME/mobile-bedroom.jpg', title: 'Bedroom Suite', category: 'Bedroom', link: 'Explore bedroom products' },
 ];
 
 export function MobileHomeCarousel() {
