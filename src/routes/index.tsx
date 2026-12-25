@@ -51,8 +51,8 @@ type Slide = {
 
 const slides: Slide[] = [
   { src: "/HOME/livingroom.jpg", label: "Living room", w: 3936, h: 2214 },
-  { src: "/HOME/diningroom.jpg", label: "Dining room", w: 3936, h: 1761 },
-  { src: "/HOME/bedroom.jpg", label: "Bedroom", w: 6000, h: 2684 },
+  { src: "/HOME/diningroom.jpg", label: "Dining room", w: 3936, h: 2214 },
+  { src: "/HOME/bedroom.jpg", label: "Bedroom", w: 3936, h: 2214 },
   { src: "/HOME/officeroom.jpg", label: "Office room", w: 6000, h: 2684 },
 ];
 
