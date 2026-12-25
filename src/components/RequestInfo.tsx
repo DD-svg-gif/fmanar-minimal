@@ -34,13 +34,13 @@ const initial: FormState = {
 
 export function RequestInfo() {
   const [f, setF] = useState<FormState>(initial);
-  const [status, setStatus] = useState<"idle" | "draft">("idle");
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
 
   const upd = <K extends keyof FormState>(k: K, v: FormState[K]) =>
     setF((prev) => ({ ...prev, [k]: v }));
 
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setErrorMsg("");
 
@@ -54,21 +54,33 @@ export function RequestInfo() {
       return;
     }
 
-    const subject = encodeURIComponent(`[FMANAR Inquiry] ${f.topic} - ${f.name} ${f.lastName}`);
-    const body = encodeURIComponent(
-      `Name: ${f.name} ${f.lastName}\n` +
-      `Email: ${f.email}\n` +
-      `Phone: ${f.telephone}\n` +
-      `Postal Code: ${f.postalCode}\n` +
-      `Country: ${f.country}\n` +
-      `Topic: ${f.topic}\n\n` +
-      `Message:\n${f.message}`
-    );
-
-    // 唤起邮件客户端直接发送至你的官方邮箱
-    trackEvent('inquiry_email_client_open');
-    window.location.href = `mailto:fmnhome2015@gmail.com?subject=${subject}&body=${body}`;
-    setStatus("draft");
+    if (status === "sending") return;
+    setStatus("sending");
+    try {
+      const response = await fetch("/api/public/request-info", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        signal: AbortSignal.timeout(20000),
+        body: JSON.stringify({
+          name: f.name + " " + f.lastName, email: f.email,
+          telephone: f.telephone, postalCode: f.postalCode,
+          country: f.country, topic: f.topic, message: f.message,
+          accepted: f.accepted,
+          company: (new FormData(e.currentTarget).get("company") as string) || "",
+        }),
+      });
+      const result = await response.json();
+      if (!response.ok || result.ok !== true) {
+        throw new Error("Email service did not accept the inquiry");
+      }
+      trackEvent('inquiry_submit_success');
+      setStatus("sent");
+      setF(initial);
+    } catch {
+      trackEvent('inquiry_submit_error');
+      setStatus("error");
+      setErrorMsg("We could not confirm your submission. Your details have been kept. Please try again, or email fmnhome2015@gmail.com.");
+    }
   };
 
   const fieldBase =
@@ -84,6 +96,7 @@ export function RequestInfo() {
         </div>
 
         <form data-clarity-mask="true" onSubmit={handleSubmit} className="space-y-4">
+          <div hidden aria-hidden="true"><label>Company<input name="company" type="text" tabIndex={-1} autoComplete="off" /></label></div>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <input 
               name="name" 
@@ -185,16 +198,17 @@ export function RequestInfo() {
           </label>
 
           {errorMsg && <p className="text-sm text-red-600 font-medium">{errorMsg}</p>}
-          {status === "draft" && (
-            <p className="text-sm text-[--gold] font-medium">Your email app has been opened. Please send the email there to complete your inquiry. If it did not open, email fmnhome2015@gmail.com or contact us on WhatsApp.</p>
+          {status === "sent" && (
+            <p className="text-sm text-[--gold] font-medium">Thank you — your inquiry has been submitted. Our team will contact you by email.</p>
           )}
 
           <div className="pt-4">
             <button 
-              type="submit" 
+              type="submit"
+              disabled={status === "sending"} 
               className="inline-block border-b border-[#1a1a1a] pb-1 text-base font-medium text-[#1a1a1a] transition hover:text-[--gold] hover:border-[--gold]"
             >
-              Open inquiry email
+              {status === "sending" ? "Sending…" : "Submit inquiry"}
             </button>
           </div>
         </form>
