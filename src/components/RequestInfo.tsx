@@ -34,7 +34,7 @@ const initial: FormState = {
 
 export function RequestInfo() {
   const [f, setF] = useState<FormState>(initial);
-  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [status, setStatus] = useState<"idle" | "draft">("idle");
   const [errorMsg, setErrorMsg] = useState("");
 
   const upd = <K extends keyof FormState>(k: K, v: FormState[K]) =>
@@ -68,8 +68,7 @@ export function RequestInfo() {
     // 唤起邮件客户端直接发送至你的官方邮箱
     trackEvent('inquiry_email_client_open');
     window.location.href = `mailto:fmnhome2015@gmail.com?subject=${subject}&body=${body}`;
-    setStatus("sent");
-    setF(initial);
+    setStatus("draft");
   };
 
   const fieldBase =
@@ -174,19 +173,20 @@ export function RequestInfo() {
           <label className="flex items-start gap-3 pt-2 text-sm text-[#1a1a1a] cursor-pointer">
             <input 
               type="checkbox" 
+              required
               checked={f.accepted}
               onChange={(e) => upd("accepted", e.target.checked)}
               className="mt-1 h-4 w-4 accent-[--gold]" 
             />
             <span>
               I have read and I accept the{" "}
-              <a href="#" className="underline underline-offset-2">privacy policy</a>. *
+              <a href="/privacy-policy" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">privacy policy</a>. *
             </span>
           </label>
 
           {errorMsg && <p className="text-sm text-red-600 font-medium">{errorMsg}</p>}
-          {status === "sent" && (
-            <p className="text-sm text-[--gold] font-medium">Thank you — your request has been sent.</p>
+          {status === "draft" && (
+            <p className="text-sm text-[--gold] font-medium">Your email app has been opened. Please send the email there to complete your inquiry. If it did not open, email fmnhome2015@gmail.com or contact us on WhatsApp.</p>
           )}
 
           <div className="pt-4">
@@ -194,7 +194,7 @@ export function RequestInfo() {
               type="submit" 
               className="inline-block border-b border-[#1a1a1a] pb-1 text-base font-medium text-[#1a1a1a] transition hover:text-[--gold] hover:border-[--gold]"
             >
-              Submit
+              Open inquiry email
             </button>
           </div>
         </form>

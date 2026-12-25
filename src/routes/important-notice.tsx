@@ -333,12 +333,12 @@ function ImportantNoticePage() {
             </nav>
 
             <div className="ml-8 flex shrink-0 items-center gap-4 text-foreground/80 md:ml-12">
-              <button aria-label="Search" className="transition hover:text-[--gold]">
+              <Link to="/products" aria-label="Browse products" className="transition hover:text-[--gold]">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                   <circle cx="11" cy="11" r="7" />
                   <path d="m20 20-3.5-3.5" />
                 </svg>
-              </button>
+              </Link>
               <span className="text-[11px] tracking-widest">EN</span>
               <span className="text-[11px] tracking-widest text-muted-foreground">AR</span>
             </div>
