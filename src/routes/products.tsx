@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { productsByCategory, MINIMAL_COLLECTION } from "@/data/product-catalog";
 import { minimalProducts } from "@/data/minimal-products";
+import { trackEvent } from '@/lib/analytics';
 import { ProductImage } from "@/components/ProductImage";
 
 export const Route = createFileRoute("/products")({
@@ -151,7 +152,12 @@ function ProductsPage() {
 
   const activeImages = selectedProduct ? getProductImages(selectedProduct) : [];
 
+  useEffect(() => {
+    trackEvent('collection_view', { collection_style: activeCategory === MINIMAL_COLLECTION ? MINIMAL_COLLECTION : 'Luxury Collection', room_category: minimalCategory ?? activeCategory });
+  }, [activeCategory, minimalCategory]);
+
   const openGallery = (product: Product) => {
+    trackEvent('product_view', { product_name: product.name, product_style: product.style ?? 'Luxury Collection', product_category: minimalCategory ?? activeCategory });
     setSelectedProduct(product);
     setCurrentImgIndex(0);
     document.body.style.overflow = "hidden";

@@ -9,6 +9,7 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
+import { AnalyticsEvents } from '@/components/AnalyticsEvents';
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SocialRail } from "@/components/SocialRail";
@@ -144,6 +145,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <Outlet />
       <SocialRail />
+      <AnalyticsEvents />
     </QueryClientProvider>
   );
 }

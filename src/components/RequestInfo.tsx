@@ -1,3 +1,4 @@
+import { trackEvent } from '@/lib/analytics';
 import { useState } from "react";
 
 const COUNTRIES = [
@@ -65,6 +66,7 @@ export function RequestInfo() {
     );
 
     // 唤起邮件客户端直接发送至你的官方邮箱
+    trackEvent('inquiry_email_client_open');
     window.location.href = `mailto:fmnhome2015@gmail.com?subject=${subject}&body=${body}`;
     setStatus("sent");
     setF(initial);
@@ -82,7 +84,7 @@ export function RequestInfo() {
           </h2>
         </div>
 
-        <form onSubmit={handleSubmit} className="space-y-4">
+        <form data-clarity-mask="true" onSubmit={handleSubmit} className="space-y-4">
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
             <input 
               name="name" 
