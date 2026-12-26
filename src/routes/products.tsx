@@ -1,3 +1,5 @@
+import { seoHead } from "@/lib/seo";
+import { SHOWROOM_ADDRESS } from "@/lib/business-info";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { productsByCategory, MINIMAL_COLLECTION } from "@/data/product-catalog";
@@ -9,20 +11,7 @@ export const Route = createFileRoute("/products")({
   validateSearch: (search: Record<string, unknown>): { category?: string } => ({
     category: typeof search.category === "string" ? search.category : undefined,
   }),
-  head: () => ({
-    meta: [
-      { title: "Products — FMANAR Luxury Italian Furniture" },
-      {
-        name: "description",
-        content: "Browse the FMANAR collection of luxury Italian furniture.",
-      },
-      { property: "og:title", content: "Products — FMANAR" },
-      {
-        property: "og:description",
-        content: "The FMANAR furniture collection. Hand-finished Italian craftsmanship.",
-      },
-    ],
-  }),
+  head: () => seoHead("Luxury & Minimalist Furniture Collections | FMANAR China", "Explore FMANAR living room, dining, bedroom and study furniture. Discuss custom dimensions, materials and whole-home furniture coordination with our team.", "/products"),
   component: ProductsPage,
 });
 
@@ -513,7 +502,7 @@ function ProductsPage() {
               </div>
 
               <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">
-                Foshan Production Base & Showroom
+                Showroom: {SHOWROOM_ADDRESS}
               </p>
               <p className="text-[9px] uppercase tracking-[0.2em] text-muted-foreground">
                 © 2026 FMANAR Maison — All rights reserved
@@ -678,7 +667,7 @@ function ProductsPage() {
             <div>
               <p className="font-display text-2xl tracking-[0.3em]">F M A N A R</p>
               <div className="mt-4 max-w-xs space-y-1 text-xs leading-relaxed text-muted-foreground">
-                <p>Address: No. 9 Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China</p>
+                <p>Showroom: {SHOWROOM_ADDRESS}</p>
                 <p>Business hours: 09:00 - 18:00 (UTC+8)</p>
               </div>
             </div>

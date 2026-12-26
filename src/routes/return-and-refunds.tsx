@@ -1,16 +1,10 @@
+import { seoHead } from "@/lib/seo";
+import { SHOWROOM_ADDRESS } from "@/lib/business-info";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 
 export const Route = createFileRoute("/return-and-refunds")({
-  head: () => ({
-    meta: [
-      { title: "Return & Refunds — FMANAR Luxury Italian Furniture" },
-      {
-        name: "description",
-        content: "Return, exchange, and refund policies for FMANAR luxury Italian furniture.",
-      },
-    ],
-  }),
+  head: () => seoHead("Returns & Refunds | FMANAR Furniture", "Read FMANAR return and refund information and contact our team about the terms applicable to your furniture order.", "/return-and-refunds"),
   component: ReturnAndRefundsPage,
 });
 
@@ -262,7 +256,7 @@ function ReturnAndRefundsPage() {
               </div>
 
               <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">
-                Foshan Production Base & Showroom
+                Showroom: {SHOWROOM_ADDRESS}
               </p>
               <p className="text-[9px] uppercase tracking-[0.2em] text-neutral-500">
                 © 2026 FMANAR Maison — All rights reserved
@@ -397,7 +391,7 @@ function ReturnAndRefundsPage() {
               <p className="font-display text-2xl tracking-[0.3em]">FMANAR</p>
               <div className="mt-4 max-w-xs space-y-1 text-xs leading-relaxed text-muted-foreground">
                 <p>
-                  Address: No. 9 Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China
+                  Showroom: {SHOWROOM_ADDRESS}
                 </p>
                 <p>Business hours: 09:00 – 18:00 (UTC+8)</p>
               </div>

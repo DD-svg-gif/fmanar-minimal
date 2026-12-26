@@ -1,16 +1,10 @@
+import { seoHead } from "@/lib/seo";
+import { SHOWROOM_ADDRESS } from "@/lib/business-info";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 
 export const Route = createFileRoute("/important-notice")({
-  head: () => ({
-    meta: [
-      { title: "Important Notice — FMANAR Luxury Italian Furniture" },
-      {
-        name: "description",
-        content: "Important notice and legal terms for FMANAR luxury Italian furniture.",
-      },
-    ],
-  }),
+  head: () => seoHead("Important Information | FMANAR Furniture", "Important information for FMANAR furniture inquiries, product specifications and orders. Contact our team to confirm your project details.", "/important-notice"),
   component: ImportantNoticePage,
 });
 
@@ -282,7 +276,7 @@ function ImportantNoticePage() {
               </div>
 
               <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">
-                Foshan Production Base & Showroom
+                Showroom: {SHOWROOM_ADDRESS}
               </p>
               <p className="text-[9px] uppercase tracking-[0.2em] text-neutral-500">
                 © 2026 FMANAR Maison — All rights reserved
@@ -420,7 +414,7 @@ function ImportantNoticePage() {
               <p className="font-display text-2xl tracking-[0.3em]">FMANAR</p>
               <div className="mt-4 max-w-xs space-y-1 text-xs leading-relaxed text-muted-foreground">
                 <p>
-                  Address: No. 9 Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China
+                  Showroom: {SHOWROOM_ADDRESS}
                 </p>
                 <p>Business hours: 09:00 – 18:00 (UTC+8)</p>
               </div>

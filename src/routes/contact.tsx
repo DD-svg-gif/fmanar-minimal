@@ -1,25 +1,11 @@
+import { seoHead } from "@/lib/seo";
+import { SHOWROOM_ADDRESS, SHOWROOM_MAP_EMBED_URL } from "@/lib/business-info";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { RequestInfo } from "@/components/RequestInfo";
 
 export const Route = createFileRoute("/contact")({
-  head: () => ({
-    meta: [
-      { title: "Contact FMANAR — Bespoke Luxury Furniture Maison" },
-      {
-        name: "description",
-        content:
-          "Contact the FMANAR team in Foshan, Guangdong for bespoke luxury furniture projects, private showroom appointments, and global ocean freight.",
-      },
-      { property: "og:title", content: "Contact FMANAR — Bespoke Luxury Furniture Maison" },
-      {
-        property: "og:description",
-        content: "Email, phone, and atelier location of FMANAR Maison, plus direct bespoke inquiry options.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seoHead("Contact FMANAR | Foshan Showroom & Furniture Inquiries", "Contact FMANAR for whole-home furniture, production to drawings, material samples and procurement inquiries. Visit our showroom in Lecong, Foshan.", "/contact"),
   component: ContactPage,
 });
 
@@ -68,9 +54,9 @@ const DETAILS = [
     href: "tel:+8613679767530",
   },
   {
-    label: "Production & Showroom Address",
+    label: "Showroom Address",
     value:
-      "No. 9, Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China",
+      SHOWROOM_ADDRESS,
   },
 ];
 
@@ -159,7 +145,7 @@ function ContactPage() {
             We would love to hear from you.
           </h2>
           <p className="text-xs leading-relaxed text-neutral-600">
-            Whether you are planning a private villa, a penthouse refurbishment, or a commercial hospitality project, our team in Foshan is prepared to assist from initial CAD blueprinting to direct global ocean shipping.
+            Tell us about your home, interior design project or procurement requirements. We can coordinate whole-home furniture, produce to drawings and discuss material samples and delivery with you.
           </p>
         </section>
 
@@ -193,9 +179,9 @@ function ContactPage() {
 
         <section className="px-5 py-8 space-y-6 divide-y divide-neutral-200">
           <div className="space-y-1">
-            <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">Showroom & Factory Location</p>
+            <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">Showroom Address</p>
             <p className="text-xs leading-relaxed text-neutral-800 pt-1">
-              No. 9, Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China
+              {SHOWROOM_ADDRESS}
             </p>
           </div>
 
@@ -222,8 +208,8 @@ function ContactPage() {
           </p>
           <div className="overflow-hidden rounded-lg border border-neutral-200">
             <iframe
-              title="FMANAR location — Longjiang Town, Shunde District, Foshan"
-              src="https://www.google.com/maps?q=No.%209%20Zhenxing%20Road%2C%20Mailang%20Village%2C%20Longjiang%20Town%2C%20Shunde%20District%2C%20Foshan%2C%20Guangdong%2C%20China&z=15&output=embed"
+              title="FMANAR showroom — Lecong Town, Shunde District, Foshan"
+              src={SHOWROOM_MAP_EMBED_URL}
               className="h-[280px] w-full"
               style={{ border: 0 }}
               loading="lazy"
@@ -329,7 +315,7 @@ function ContactPage() {
       </div>
 
       <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">
-        Foshan Production Base & Showroom
+        Showroom: {SHOWROOM_ADDRESS}
       </p>
       <p className="text-[9px] uppercase tracking-[0.2em] text-neutral-500">
         © 2026 FMANAR Maison — All rights reserved
@@ -409,8 +395,8 @@ function ContactPage() {
             <p className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground/70">Find us</p>
             <div className="mt-6 overflow-hidden border border-border/40">
               <iframe
-                title="FMANAR location — Longjiang Town, Shunde District, Foshan"
-                src="https://www.google.com/maps?q=No.%209%20Zhenxing%20Road%2C%20Mailang%20Village%2C%20Longjiang%20Town%2C%20Shunde%20District%2C%20Foshan%2C%20Guangdong%2C%20China&z=15&output=embed"
+                title="FMANAR showroom — Lecong Town, Shunde District, Foshan"
+                src={SHOWROOM_MAP_EMBED_URL}
                 className="h-[380px] w-full md:h-[460px]"
                 style={{ border: 0 }}
                 loading="lazy"
@@ -431,7 +417,7 @@ function ContactPage() {
             <div>
               <p className="font-display text-2xl tracking-[0.3em]">F M A N A R</p>
               <div className="mt-4 max-w-xs space-y-1 text-xs leading-relaxed text-muted-foreground">
-                <p>Address: No. 9 Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China</p>
+                <p>Showroom: {SHOWROOM_ADDRESS}</p>
                 <p>Business hours: 09:00 - 18:00 (UTC+8)</p>
               </div>
             </div>

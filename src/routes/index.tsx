@@ -1,3 +1,6 @@
+import { ProjectServices } from "@/components/ProjectServices";
+import { seoHead } from "@/lib/seo";
+import { SHOWROOM_ADDRESS } from "@/lib/business-info";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { MobileHomeCarousel } from "@/components/MobileHomeCarousel";
@@ -5,22 +8,7 @@ import { RequestInfo } from "@/components/RequestInfo";
 import { getCategoryProductCount } from "@/data/product-catalog";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "FMANAR — Bespoke Luxury Furniture Maison" },
-      {
-        name: "description",
-        content:
-          "High-end custom Italian furniture for luxury villas, apartments, and hotels. Handcrafted with solid beech wood and premium leathers.",
-      },
-      { property: "og:title", content: "FMANAR — Bespoke Luxury Furniture Maison" },
-      {
-        property: "og:description",
-        content:
-          "Direct factory production base, bespoke sizing, and white-glove global delivery.",
-      },
-    ],
-  }),
+  head: () => seoHead("Custom Luxury Furniture Manufacturer in China | FMANAR", "FMANAR manufactures custom furniture for luxury homes, villas, interior designers and procurement teams. Whole-home coordination and a showroom in Lecong, Foshan.", "/"),
   component: HomePage,
 });
 
@@ -161,7 +149,7 @@ function HomePage() {
             Ready to Redefine the Way You Live?
           </h2>
           <p className="mt-4 text-xs leading-relaxed text-neutral-600">
-            From spatial blueprints and custom CAD sizing to solid beech wood curvature and full-grain aniline leather selection, FMANAR Maison executes bespoke furniture solutions for luxury residences, penthouses, and hospitality projects worldwide.
+            We manufacture custom furniture in China for luxury homes and villas. Our team can coordinate whole-home furniture, produce to drawings and provide leather, fabric and wood samples for your project.
           </p>
           <div className="mt-6">
             <a
@@ -219,6 +207,7 @@ function HomePage() {
         </section>
 
       {/* 📱 移动端专属页脚 (含客户服务标签与社交媒体图标) */}
+<ProjectServices />
 <footer className="bg-[#24272a] px-6 py-12 text-white">
   <div className="text-center space-y-6">
     {/* 1. 品牌 LOGO */}
@@ -310,7 +299,7 @@ function HomePage() {
       </div>
 
       <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">
-        Foshan Production Base & Showroom
+        Showroom: {SHOWROOM_ADDRESS}
       </p>
       <p className="text-[9px] uppercase tracking-[0.2em] text-neutral-500">
         © 2026 FMANAR Maison — All rights reserved
@@ -482,6 +471,7 @@ function HomePage() {
         </section>
 
         {/* 5. 原版 PC 端 RequestInfo 表单 */}
+        <ProjectServices />
         <div id="request-info">
           <RequestInfo />
         </div>
@@ -492,7 +482,7 @@ function HomePage() {
             <div>
               <p className="font-display text-2xl tracking-[0.3em]">FMANAR</p>
               <div className="mt-4 max-w-xs space-y-1 text-xs leading-relaxed text-muted-foreground">
-                <p>Address: No. 9 Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China</p>
+                <p>Showroom: {SHOWROOM_ADDRESS}</p>
                 <p>Business hours: 09:00 - 18:00 (UTC+8)</p>
               </div>
             </div>

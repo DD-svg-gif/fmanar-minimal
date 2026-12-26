@@ -1,0 +1,71 @@
+import { DELIVERY_OPTIONS, PRODUCTION_TIME } from "@/lib/business-info";
+
+export const services = [
+  {
+    path: "/villa-furniture",
+    label: "For homeowners",
+    title: "Whole-home furniture for luxury homes & villas",
+    seoTitle: "Custom Villa & Whole-Home Furniture | FMANAR China",
+    description: "Whole-home furniture coordination and custom furniture for luxury homes and villas. Explore FMANAR's collections, discuss your project and visit our Foshan showroom.",
+    image: "/HOME/livingroom.jpg",
+    imageAlt: "Coordinated living room furniture from the FMANAR collection",
+    intro: "Bring the rooms of your home together with coordinated furniture. FMANAR supports homeowners with whole-home furniture matching, selected pieces and project-specific customization, backed by our furniture manufacturing team in China.",
+    sections: [
+      { title: "A considered collection for every room", text: "We can coordinate furniture across living rooms, dining rooms, bedrooms, studies and relaxation spaces. Tell us about your home, preferred style and the rooms you would like to furnish so we can discuss a suitable selection together." },
+      { title: "Discuss the details of your home", text: "Share your floor plan, room dimensions, reference images and furniture preferences. Where custom products are required, we will discuss the drawings, dimensions and material specifications with you before confirming the production plan." },
+      { title: "Production time", text: PRODUCTION_TIME },
+      { title: "Choose your delivery arrangement", text: DELIVERY_OPTIONS },
+    ],
+    questions: [
+      { question: "Can you help furnish an entire home?", answer: "Yes. We can coordinate furniture for multiple rooms and discuss how the selected pieces, materials and styles work together throughout your home." },
+      { question: "Can I order a single piece first?", answer: "Yes. Orders can start from one piece. Contact us to discuss the product, materials and any customization requirements." },
+      { question: "How do I start a project?", answer: "Send us your project location, the rooms you want to furnish and any plans or reference images. Our team will discuss your requirements and the next steps with you." },
+    ],
+    cta: "Tell us about your home",
+  },
+  {
+    path: "/interior-designers",
+    label: "For interior designers",
+    title: "Furniture manufacturing for interior designers",
+    seoTitle: "Custom Furniture for Interior Designers | FMANAR Manufacturer",
+    description: "FMANAR manufactures furniture to drawings for interior design projects. Discuss custom dimensions, leather, fabric and wood samples with our furniture manufacturing team.",
+    image: "/about/pise.jpg",
+    imageAlt: "Leather and fabric material selections for furniture projects",
+    intro: "Work with a furniture manufacturing team that can produce to your drawings. FMANAR supports interior designers with project coordination, material samples and custom furniture for residential interiors.",
+    sections: [
+      { title: "Production to your drawings", text: "We can manufacture furniture according to project drawings and discuss custom dimensions and construction requirements with your team. Share the relevant drawings and specifications so we can review the details together." },
+      { title: "Leather, fabric & wood samples", text: "We can provide leather, fabric and wood samples to support your material selections. Tell us the finishes, textures and other material requirements for your project so we can discuss suitable samples and specifications." },
+      { title: "Project-specific coordination", text: "We can work with your drawings and project requirements. Dimensions, materials, quantities and production details are discussed directly with you, allowing the agreed furniture specifications to guide the project." },
+      { title: "Confirm your schedule", text: PRODUCTION_TIME },
+    ],
+    questions: [
+      { question: "Can you manufacture a designer's custom furniture drawings?", answer: "Yes. We can produce to drawings. Please send the project drawings, dimensions and material requirements so we can discuss the specifications with you." },
+      { question: "Which material samples can you provide?", answer: "We can provide leather, fabric and wood samples. Contact us with your project's material requirements to discuss the sample selection." },
+      { question: "Can I start with one piece?", answer: "Yes. Orders can start from one piece. The specifications and production time for custom products are confirmed separately." },
+    ],
+    cta: "Discuss your design project",
+  },
+  {
+    path: "/furniture-procurement",
+    label: "For procurement teams",
+    title: "Furniture procurement, shaped around your project",
+    seoTitle: "Furniture Procurement & Custom Manufacturing | FMANAR China",
+    description: "Source furniture from FMANAR with orders from one piece, project-specific material requirements and third-party inspection. Contact our team to discuss your procurement needs.",
+    image: "/about/dabao.jpg",
+    imageAlt: "Furniture being prepared for shipment",
+    intro: "Whether you are sourcing one piece or coordinating a larger furniture order, start with a conversation. FMANAR works directly with buyers to discuss the products, material requirements and delivery arrangements for each project.",
+    sections: [
+      { title: "Orders from one piece", text: "Orders can start from one piece. Share your product selection and quantities so we can discuss the order details with you." },
+      { title: "Your material requirements", text: "Tell us your required materials and finishes, including any leather, fabric or wood specifications. We can work with project-specific material requirements and will confirm the details with you during consultation." },
+      { title: "Third-party inspection", text: "We accept third-party inspection. Please discuss your inspection requirements with us so the scope and arrangements can be agreed for your order." },
+      { title: "Confirm the commercial details together", text: "Product specifications, quantities, production timing and shipping arrangements depend on the order. Send us your requirements first; our team will discuss the details and prepare a project-specific quotation." },
+    ],
+    questions: [
+      { question: "What is your minimum order quantity?", answer: "Orders can start from one piece. Contact us with the selected product and any custom requirements to confirm your order details." },
+      { question: "Do you accept third-party inspection?", answer: "Yes. We accept third-party inspection. Inspection requirements and arrangements should be discussed with our team for your specific order." },
+      { question: "Can I use my own shipping provider?", answer: DELIVERY_OPTIONS },
+      { question: "How long does production take?", answer: PRODUCTION_TIME },
+    ],
+    cta: "Discuss your procurement requirements",
+  },
+] as const;

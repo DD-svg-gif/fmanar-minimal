@@ -9,6 +9,8 @@ const COUNTRIES = [
 
 const TOPICS = [
   "Product inquiry",
+  "Whole-home furniture",
+  "Furniture procurement",
   "Trade / Interior designer",
   "Press",
   "General question",

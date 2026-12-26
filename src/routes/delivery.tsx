@@ -1,16 +1,11 @@
+import { DeliveryInformation } from "@/components/DeliveryInformation";
+import { seoHead } from "@/lib/seo";
+import { SHOWROOM_ADDRESS } from "@/lib/business-info";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 
 export const Route = createFileRoute("/delivery")({
-  head: () => ({
-    meta: [
-      { title: "Delivery — FMANAR Luxury Italian Furniture" },
-      {
-        name: "description",
-        content: "Delivery and shipping information for FMANAR luxury Italian furniture.",
-      },
-    ],
-  }),
+  head: () => seoHead("Furniture Production Times & Delivery | FMANAR", "FMANAR production time is 50 working days; custom product timing is confirmed separately. Discuss customs clearance and home delivery or port handover.", "/delivery"),
   component: DeliveryPage,
 });
 
@@ -110,60 +105,8 @@ function DeliveryPage() {
 
         {/* 移动端正文内容 */}
         <main className="px-5 py-8 flex-1 space-y-8">
-          <div className="border-b border-neutral-200 pb-4">
-            <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400 font-semibold">
-              Customer Care
-            </p>
-            <h1 className="font-display text-3xl font-normal text-neutral-900 mt-1">
-              Delivery & Shipping
-            </h1>
-          </div>
-
-          <div className="space-y-8 text-xs leading-relaxed text-neutral-600">
-            <section className="space-y-2">
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-900 border-b border-neutral-200 pb-1.5">
-                Delivery Services
-              </h2>
-              <p>
-                To ensure all product prices remain at direct ex-factory rates, shipping costs are not included. If you have a preferred logistics provider, FMANAR will fully coordinate with them. Alternatively, if you do not have a designated carrier, our trusted logistics partners are available to provide comprehensive, high-quality service.
-              </p>
-            </section>
-
-            <section className="space-y-2">
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-900 border-b border-neutral-200 pb-1.5">
-                Dispatch & Processing Times
-              </h2>
-              <div className="bg-neutral-50 p-4 rounded-lg border border-neutral-200 space-y-2">
-                <p>
-                  <strong className="text-neutral-900">In-Stock Items:</strong> Shipped within 2–5 business days following order confirmation.
-                </p>
-                <p>
-                  <strong className="text-neutral-900">Custom Orders:</strong> Delivered in 45–50 business days, as every made-to-order piece is meticulously handcrafted in our workshop.
-                </p>
-              </div>
-            </section>
-
-            <section className="space-y-3">
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-900 border-b border-neutral-200 pb-1.5">
-                Delivery Method & Installation
-              </h2>
-              <p>
-                <strong className="text-neutral-900">Client-Designated Carrier:</strong> Prior to shipment, we will verify the products with you via photos and video to ensure perfection, then secure them in custom wooden crates before handing them over to your specified freight provider.
-              </p>
-              <p>
-                <strong className="text-neutral-900">Our Partnered Freight Service:</strong> Upon video confirmation, our trusted logistics partners will provide a comprehensive white-glove service. This includes delivering the items directly to your room of choice, complete unpacking, full assembly and inspection, and removal of all packaging materials.
-              </p>
-            </section>
-
-            <section className="space-y-2">
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-900 border-b border-neutral-200 pb-1.5">
-                Tracking & Support
-              </h2>
-              <p>
-                Once your shipment is dispatched, you will receive a tracking link along with direct contact for our logistics coordinator to schedule a delivery time window that best suits your schedule.
-              </p>
-            </section>
-          </div>
+          <h1 className="font-display text-3xl mb-8">Production & Delivery</h1>
+          <DeliveryInformation />
         </main>
 
         {/* 移动端统一专属页脚 */}
@@ -252,7 +195,7 @@ function DeliveryPage() {
               </div>
 
               <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">
-                Foshan Production Base & Showroom
+                Showroom: {SHOWROOM_ADDRESS}
               </p>
               <p className="text-[9px] uppercase tracking-[0.2em] text-neutral-500">
                 © 2026 FMANAR Maison — All rights reserved
@@ -317,49 +260,8 @@ function DeliveryPage() {
 
         {/* 页面主体内容区 */}
         <main className="mx-auto w-full max-w-4xl px-8 pt-36 pb-20 flex-1">
-          <h1 className="font-display text-4xl md:text-5xl text-foreground text-center mb-12 tracking-wide">
-            Delivery & Shipping Information
-          </h1>
-          <div className="space-y-10 text-sm leading-relaxed text-muted-foreground">
-            <section className="space-y-3">
-              <h2 className="text-lg font-medium text-foreground tracking-wider uppercase border-b border-border/30 pb-2">
-                Delivery Services
-              </h2>
-              <p>
-                To ensure all product prices remain at direct ex-factory rates, shipping costs are not included. If you have a preferred logistics provider, FMANAR will fully coordinate with them. Alternatively, if you do not have a designated carrier, our trusted logistics partners are available to provide comprehensive, high-quality service.
-              </p>
-            </section>
-
-            <section className="space-y-3">
-              <h2 className="text-lg font-medium text-foreground tracking-wider uppercase border-b border-border/30 pb-2">
-                Dispatch & Processing Times
-              </h2>
-              <p>
-                In-Stock Items: Shipped within 2–5 business days following order confirmation.Custom Orders: Delivered in 45–50 business days, as every made-to-order piece is meticulously handcrafted in our workshop.
-              </p>
-            </section>
-
-            <section className="space-y-3">
-              <h2 className="text-lg font-medium text-foreground tracking-wider uppercase border-b border-border/30 pb-2">
-                Delivery Method & Installation
-              </h2>
-              <p>
-                Client-Designated Carrier: Prior to shipment, we will verify the products with you via photos and video to ensure perfection, then secure them in custom wooden crates before handing them over to your specified freight provider.
-                <br />
-                <br />
-                Our Partnered Freight Service: Upon video confirmation, our trusted logistics partners will provide a comprehensive white-glove service. This includes delivering the items directly to your room of choice, complete unpacking, full assembly and inspection, and removal of all packaging materials.
-              </p>
-            </section>
-
-            <section className="space-y-3">
-              <h2 className="text-lg font-medium text-foreground tracking-wider uppercase border-b border-border/30 pb-2">
-                Tracking & Support
-              </h2>
-              <p>
-                Once your shipment is dispatched, you will receive a tracking link along with direct contact for our logistics coordinator to schedule a delivery time window that best suits your schedule.
-              </p>
-            </section>
-          </div>
+          <h1 className="font-display text-4xl md:text-5xl mb-12">Production & Delivery</h1>
+          <DeliveryInformation />
         </main>
 
         {/* PC 端 4 列页脚 */}
@@ -369,7 +271,7 @@ function DeliveryPage() {
               <p className="font-display text-2xl tracking-[0.3em]">FMANAR</p>
               <div className="mt-4 max-w-xs space-y-1 text-xs leading-relaxed text-muted-foreground">
                 <p>
-                  Address: No. 9 Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China
+                  Showroom: {SHOWROOM_ADDRESS}
                 </p>
                 <p>Business hours: 09:00 – 18:00 (UTC+8)</p>
               </div>

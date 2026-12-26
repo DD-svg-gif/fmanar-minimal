@@ -1,16 +1,11 @@
+import { ShippingInformation } from "@/components/DeliveryInformation";
+import { seoHead } from "@/lib/seo";
+import { SHOWROOM_ADDRESS } from "@/lib/business-info";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 
 export const Route = createFileRoute("/shipping-policy")({
-  head: () => ({
-    meta: [
-      { title: "Shipping Policy — FMANAR Luxury Italian Furniture" },
-      {
-        name: "description",
-        content: "Shipping and logistics policies for FMANAR luxury Italian furniture.",
-      },
-    ],
-  }),
+  head: () => seoHead("Furniture Shipping Arrangements | FMANAR", "Discuss customs clearance and delivery to your home, or port handover to your own ocean freight provider. Shipping scope and costs are confirmed for your order.", "/shipping-policy"),
   component: ShippingPolicyPage,
 });
 
@@ -110,59 +105,8 @@ function ShippingPolicyPage() {
 
         {/* 移动端正文内容 */}
         <main className="px-5 py-8 flex-1 space-y-8">
-          <div className="border-b border-neutral-200 pb-4">
-            <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400 font-semibold">
-              Customer Care
-            </p>
-            <h1 className="font-display text-3xl font-normal text-neutral-900 mt-1">
-              Shipping Policy
-            </h1>
-          </div>
-
-          <div className="space-y-8 text-xs leading-relaxed text-neutral-600">
-            <section className="space-y-2">
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-900 border-b border-neutral-200 pb-1.5">
-                Global Logistics & White-Glove Transport
-              </h2>
-              <p>
-                FMANAR crafts bespoke luxury furniture for prestigious residential and commercial clients worldwide. In partnership with elite white-glove logistics specialists, we meticulously manage every aspect of transit with uncompromised precision.
-              </p>
-            </section>
-
-            <section className="space-y-3">
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-900 border-b border-neutral-200 pb-1.5">
-                Shipping & White-Glove Services
-              </h2>
-              <p>
-                All orders dispatched via our partnered carriers include standard door-to-door (threshold) delivery by default. Standard delivery does not include room-of-choice placement, uncrating, in-home assembly, installation, or removal of packaging materials.
-              </p>
-              <p>
-                If your delivery requires room-of-choice placement, stair carry, product assembly, or specialized handling (collectively referred to as "White-Glove Services"), please contact our Customer Care team at least 3 business days in advance.
-              </p>
-
-              <div className="bg-neutral-50 p-4 rounded-lg border border-neutral-200 space-y-2.5">
-                <p className="font-medium text-neutral-900 uppercase text-[10px] tracking-wider">
-                  Important Terms for White-Glove Services:
-                </p>
-                <ul className="space-y-1.5 text-neutral-600 list-disc pl-4">
-                  <li><strong className="text-neutral-800">Optional Add-On:</strong> White-Glove Service is an optional, paid add-on service.</li>
-                  <li><strong className="text-neutral-800">Potential Additional Fees:</strong> Supplemental charges may apply for remote regions, stair-carries, restricted elevator access, or oversized crates.</li>
-                  <li><strong className="text-neutral-800">On-Site Presence:</strong> You or an authorized representative (18+) must be present during delivery.</li>
-                  <li><strong className="text-neutral-800">Scope of Work:</strong> Includes placement, assembly (where applicable), and full packaging removal.</li>
-                  <li><strong className="text-neutral-800">Safety & Refusal:</strong> We reserve the right to decline services if site conditions are unsafe.</li>
-                </ul>
-              </div>
-            </section>
-
-            <section className="space-y-2">
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-900 border-b border-neutral-200 pb-1.5">
-                Freight Insurance
-              </h2>
-              <p>
-                Every single order is fully insured against theft, loss, or damage during international transit up until the moment it is signed for and inspected at your designated location.
-              </p>
-            </section>
-          </div>
+          <h1 className="font-display text-3xl mb-8">Shipping Arrangements</h1>
+          <ShippingInformation />
         </main>
 
         {/* 移动端统一专属页脚 */}
@@ -251,7 +195,7 @@ function ShippingPolicyPage() {
               </div>
 
               <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">
-                Foshan Production Base & Showroom
+                Showroom: {SHOWROOM_ADDRESS}
               </p>
               <p className="text-[9px] uppercase tracking-[0.2em] text-neutral-500">
                 © 2026 FMANAR Maison — All rights reserved
@@ -314,61 +258,8 @@ function ShippingPolicyPage() {
         </header>
 
         <main className="mx-auto w-full max-w-4xl px-8 pt-36 pb-20 flex-1">
-          <h1 className="font-display text-4xl md:text-5xl text-foreground text-center mb-12 tracking-wide">
-            Shipping Policy
-          </h1>
-          <div className="space-y-10 text-sm leading-relaxed text-muted-foreground">
-            <section className="space-y-3">
-              <h2 className="text-lg font-medium text-foreground tracking-wider uppercase border-b border-border/30 pb-2">
-                Global Logistics & White-Glove Transport
-              </h2>
-              <p>
-                FMANAR crafts bespoke luxury furniture for prestigious residential and commercial clients worldwide. In partnership with elite white-glove logistics specialists, we meticulously manage every aspect of transit with uncompromised precision.
-              </p>
-            </section>
-
-            <section className="space-y-3">
-              <h2 className="text-lg font-medium text-foreground tracking-wider uppercase border-b border-border/30 pb-2">
-                Shipping & White-Glove Services
-              </h2>
-              <p>
-                All orders dispatched via our partnered carriers include standard door-to-door (threshold) delivery by default. Standard delivery does not include room-of-choice placement, uncrating, in-home assembly, installation, or removal of packaging materials.
-                <br /><br />
-                If your delivery requires room-of-choice placement, stair carry, product assembly, or specialized handling (collectively referred to as "White-Glove Services"), please contact our Customer Care team at least 3 business days in advance. We will coordinate with our logistics partners to arrange tailored solutions for you.
-                <br /><br />
-                Important Terms for White-Glove Services:
-                <br /><br />
-                •&nbsp;Optional Add-On: White-Glove Service is an optional, paid add-on service.
-                <br /><br />
-                •&nbsp;Potential Additional Fees: Supplemental charges may apply under certain circumstances, including but not limited to:
-                <br /><br />
-                &nbsp; • &nbsp; Delivery to remote or difficult-to-access regions
-                <br /><br />
-                &nbsp; • &nbsp; Stair-carry services
-                <br /><br />
-                &nbsp; • &nbsp; Specialized handling of oversized or heavy items
-                <br /><br />
-                &nbsp; • &nbsp; Deliveries with restricted building access or specific entry protocols
-                <br /><br />
-                •&nbsp;On-Site Presence Required: You or a designated authorized representative (aged 18 or older) must be present during the entire delivery and sign off upon completion of the White-Glove Service.
-                <br /><br />
-                •&nbsp;Service Scope & Access Conditions: White-Glove Service includes placement in your room of choice, assembly (where applicable), and complete removal of packaging materials. Additional fees may be incurred based on delivery conditions, such as multiple flights of stairs, restricted pathways, lack of elevator access, narrow stairwells, or oversized items.
-                <br /><br />
-                •&nbsp;Safety & Right of Refusal: To protect our personnel and your property, we reserve the right to decline or suspend White-Glove Services if delivery conditions are deemed unsafe (e.g., icy steps, blocked passageways).
-                <br /><br />
-                •&nbsp;Health & Hygiene Policy: For health and safety reasons, our White-Glove Service will not handle, move, or haul away any existing items that are stained, soiled, or contaminated.
-              </p>
-            </section>
-
-            <section className="space-y-3">
-              <h2 className="text-lg font-medium text-foreground tracking-wider uppercase border-b border-border/30 pb-2">
-                Freight Insurance
-              </h2>
-              <p>
-                Every single order is fully insured against theft, loss, or damage during international transit up until the moment it is signed for and inspected at your designated location.
-              </p>
-            </section>
-          </div>
+          <h1 className="font-display text-4xl md:text-5xl mb-12">Shipping Arrangements</h1>
+          <ShippingInformation />
         </main>
 
         <footer className="border-t border-border/40 px-8 py-16">
@@ -377,7 +268,7 @@ function ShippingPolicyPage() {
               <p className="font-display text-2xl tracking-[0.3em]">FMANAR</p>
               <div className="mt-4 max-w-xs space-y-1 text-xs leading-relaxed text-muted-foreground">
                 <p>
-                  Address: No. 9 Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China
+                  Showroom: {SHOWROOM_ADDRESS}
                 </p>
                 <p>Business hours: 09:00 – 18:00 (UTC+8)</p>
               </div>

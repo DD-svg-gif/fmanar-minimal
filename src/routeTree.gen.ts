@@ -13,12 +13,16 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DeliveryRouteImport } from './routes/delivery'
+import { Route as FurnitureProcurementRouteImport } from './routes/furniture-procurement'
 import { Route as ImportantNoticeRouteImport } from './routes/important-notice'
+import { Route as InteriorDesignersRouteImport } from './routes/interior-designers'
 import { Route as McpRouteImport } from './routes/mcp'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as ProductsRouteImport } from './routes/products'
 import { Route as ReturnAndRefundsRouteImport } from './routes/return-and-refunds'
 import { Route as ShippingPolicyRouteImport } from './routes/shipping-policy'
+import { Route as ShowroomRouteImport } from './routes/showroom'
+import { Route as VillaFurnitureRouteImport } from './routes/villa-furniture'
 import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
 import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
 import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
@@ -44,9 +48,19 @@ const DeliveryRoute = DeliveryRouteImport.update({
   path: '/delivery',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FurnitureProcurementRoute = FurnitureProcurementRouteImport.update({
+  id: '/furniture-procurement',
+  path: '/furniture-procurement',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ImportantNoticeRoute = ImportantNoticeRouteImport.update({
   id: '/important-notice',
   path: '/important-notice',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InteriorDesignersRoute = InteriorDesignersRouteImport.update({
+  id: '/interior-designers',
+  path: '/interior-designers',
   getParentRoute: () => rootRouteImport,
 } as any)
 const McpRoute = McpRouteImport.update({
@@ -72,6 +86,16 @@ const ReturnAndRefundsRoute = ReturnAndRefundsRouteImport.update({
 const ShippingPolicyRoute = ShippingPolicyRouteImport.update({
   id: '/shipping-policy',
   path: '/shipping-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShowroomRoute = ShowroomRouteImport.update({
+  id: '/showroom',
+  path: '/showroom',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VillaFurnitureRoute = VillaFurnitureRouteImport.update({
+  id: '/villa-furniture',
+  path: '/villa-furniture',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Char91DotmcpChar93ListToolsRoute =
@@ -103,12 +127,16 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/delivery': typeof DeliveryRoute
+  '/furniture-procurement': typeof FurnitureProcurementRoute
   '/important-notice': typeof ImportantNoticeRoute
+  '/interior-designers': typeof InteriorDesignersRoute
   '/mcp': typeof McpRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/products': typeof ProductsRoute
   '/return-and-refunds': typeof ReturnAndRefundsRoute
   '/shipping-policy': typeof ShippingPolicyRoute
+  '/showroom': typeof ShowroomRoute
+  '/villa-furniture': typeof VillaFurnitureRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
@@ -119,12 +147,16 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/delivery': typeof DeliveryRoute
+  '/furniture-procurement': typeof FurnitureProcurementRoute
   '/important-notice': typeof ImportantNoticeRoute
+  '/interior-designers': typeof InteriorDesignersRoute
   '/mcp': typeof McpRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/products': typeof ProductsRoute
   '/return-and-refunds': typeof ReturnAndRefundsRoute
   '/shipping-policy': typeof ShippingPolicyRoute
+  '/showroom': typeof ShowroomRoute
+  '/villa-furniture': typeof VillaFurnitureRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
@@ -136,12 +168,16 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
   '/delivery': typeof DeliveryRoute
+  '/furniture-procurement': typeof FurnitureProcurementRoute
   '/important-notice': typeof ImportantNoticeRoute
+  '/interior-designers': typeof InteriorDesignersRoute
   '/mcp': typeof McpRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/products': typeof ProductsRoute
   '/return-and-refunds': typeof ReturnAndRefundsRoute
   '/shipping-policy': typeof ShippingPolicyRoute
+  '/showroom': typeof ShowroomRoute
+  '/villa-furniture': typeof VillaFurnitureRoute
   '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
@@ -154,12 +190,16 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/delivery'
+    | '/furniture-procurement'
     | '/important-notice'
+    | '/interior-designers'
     | '/mcp'
     | '/privacy-policy'
     | '/products'
     | '/return-and-refunds'
     | '/shipping-policy'
+    | '/showroom'
+    | '/villa-furniture'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
     | '/.mcp/invoke-tool/$tool'
@@ -170,12 +210,16 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/delivery'
+    | '/furniture-procurement'
     | '/important-notice'
+    | '/interior-designers'
     | '/mcp'
     | '/privacy-policy'
     | '/products'
     | '/return-and-refunds'
     | '/shipping-policy'
+    | '/showroom'
+    | '/villa-furniture'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
     | '/.mcp/invoke-tool/$tool'
@@ -186,12 +230,16 @@ export interface FileRouteTypes {
     | '/about'
     | '/contact'
     | '/delivery'
+    | '/furniture-procurement'
     | '/important-notice'
+    | '/interior-designers'
     | '/mcp'
     | '/privacy-policy'
     | '/products'
     | '/return-and-refunds'
     | '/shipping-policy'
+    | '/showroom'
+    | '/villa-furniture'
     | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
     | '/.mcp/invoke-tool/$tool'
@@ -203,12 +251,16 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
   DeliveryRoute: typeof DeliveryRoute
+  FurnitureProcurementRoute: typeof FurnitureProcurementRoute
   ImportantNoticeRoute: typeof ImportantNoticeRoute
+  InteriorDesignersRoute: typeof InteriorDesignersRoute
   McpRoute: typeof McpRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   ProductsRoute: typeof ProductsRoute
   ReturnAndRefundsRoute: typeof ReturnAndRefundsRoute
   ShippingPolicyRoute: typeof ShippingPolicyRoute
+  ShowroomRoute: typeof ShowroomRoute
+  VillaFurnitureRoute: typeof VillaFurnitureRoute
   Char91DotmcpChar93ListToolsRoute: typeof Char91DotmcpChar93ListToolsRoute
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   Char91DotmcpChar93InvokeToolToolRoute: typeof Char91DotmcpChar93InvokeToolToolRoute
@@ -245,11 +297,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DeliveryRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/furniture-procurement': {
+      id: '/furniture-procurement'
+      path: '/furniture-procurement'
+      fullPath: '/furniture-procurement'
+      preLoaderRoute: typeof FurnitureProcurementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/important-notice': {
       id: '/important-notice'
       path: '/important-notice'
       fullPath: '/important-notice'
       preLoaderRoute: typeof ImportantNoticeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/interior-designers': {
+      id: '/interior-designers'
+      path: '/interior-designers'
+      fullPath: '/interior-designers'
+      preLoaderRoute: typeof InteriorDesignersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/mcp': {
@@ -285,6 +351,20 @@ declare module '@tanstack/react-router' {
       path: '/shipping-policy'
       fullPath: '/shipping-policy'
       preLoaderRoute: typeof ShippingPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/showroom': {
+      id: '/showroom'
+      path: '/showroom'
+      fullPath: '/showroom'
+      preLoaderRoute: typeof ShowroomRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/villa-furniture': {
+      id: '/villa-furniture'
+      path: '/villa-furniture'
+      fullPath: '/villa-furniture'
+      preLoaderRoute: typeof VillaFurnitureRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.mcp/list-tools': {
@@ -323,12 +403,16 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
   DeliveryRoute: DeliveryRoute,
+  FurnitureProcurementRoute: FurnitureProcurementRoute,
   ImportantNoticeRoute: ImportantNoticeRoute,
+  InteriorDesignersRoute: InteriorDesignersRoute,
   McpRoute: McpRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   ProductsRoute: ProductsRoute,
   ReturnAndRefundsRoute: ReturnAndRefundsRoute,
   ShippingPolicyRoute: ShippingPolicyRoute,
+  ShowroomRoute: ShowroomRoute,
+  VillaFurnitureRoute: VillaFurnitureRoute,
   Char91DotmcpChar93ListToolsRoute: Char91DotmcpChar93ListToolsRoute,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:
     Char91DotwellKnownChar93OauthProtectedResourceRoute,

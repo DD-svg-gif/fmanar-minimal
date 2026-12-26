@@ -1,26 +1,11 @@
+import { seoHead } from "@/lib/seo";
+import { SHOWROOM_ADDRESS } from "@/lib/business-info";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { AboutIntro, Customization, WhyChooseUs } from "@/components/SiteSections";
 
 export const Route = createFileRoute("/about")({
-  head: () => ({
-    meta: [
-      { title: "About FMANAR — Bespoke Luxury Furniture Maison" },
-      {
-        name: "description",
-        content:
-          "FMANAR designs and manufactures high-end custom furniture for villas, luxury apartments, and star-rated hotels, with its own 20,000+ m² production base and showroom.",
-      },
-      { property: "og:title", content: "About FMANAR — Bespoke Luxury Furniture Maison" },
-      {
-        property: "og:description",
-        content:
-          "Own production base, solid beech wood craftsmanship, and global delivery for luxury interiors.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () => seoHead("About FMANAR | Custom Furniture Manufacturing in China", "Meet FMANAR, a furniture manufacturer supporting luxury homeowners, interior designers and procurement teams, with a showroom in Lecong, Foshan.", "/about"),
   component: AboutPage,
 });
 
@@ -133,7 +118,7 @@ function AboutPage() {
         <div className="divide-y divide-neutral-200">
           <article className="px-5 py-8 space-y-4">
             <p className="text-xs leading-relaxed text-neutral-700">
-              Established in 2015, Foshan Fmanar Furniture is situated in Longjiang Town, Shunde District, Foshan City—the recognized epicenter of furniture manufacturing. As an integrated modern maison combining R&D, bespoke craftsmanship, and global logistics, the company operates an independent production base of over 20,000 m² alongside an expansive 12,000 m² high-end showroom.
+              FMANAR is a furniture manufacturer supporting luxury homeowners, interior designers and procurement teams. We coordinate whole-home furniture, manufacture to drawings and provide leather, fabric and wood samples. Visit our showroom in Lecong, Foshan to discuss your project.
             </p>
             <div className="overflow-hidden rounded-md bg-neutral-100">
               <img
@@ -144,7 +129,7 @@ function AboutPage() {
               />
             </div>
             <p className="text-[10px] text-neutral-400 uppercase tracking-wider">
-              12,000+ m² Luxury Showroom · Longjiang, Foshan
+              Luxury Furniture Showroom · Lecong, Foshan
             </p>
           </article>
 
@@ -213,7 +198,7 @@ function AboutPage() {
               Global Ocean Logistics
             </h2>
             <p className="text-xs leading-relaxed text-neutral-600">
-              Cost-effective and fully transparent ocean shipping solutions. From FCL and LCL to complete Door-to-Door (DDP) customs clearance, we deliver seamless supply-chain service directly to private residences and hotels worldwide.
+              We can arrange customs clearance and delivery to your home, or hand over your order at the port for shipment with your preferred ocean freight provider. Route, costs and service scope are confirmed with you.
             </p>
             <div className="overflow-hidden rounded-md bg-neutral-100">
               <img
@@ -224,7 +209,7 @@ function AboutPage() {
               />
             </div>
             <p className="text-[10px] text-neutral-400 uppercase tracking-wider">
-              Worldwide FCL / LCL Container & DDP Services
+              Home Delivery or Port Handover
             </p>
           </article>
         </div>
@@ -328,7 +313,7 @@ function AboutPage() {
               </div>
 
               <p className="text-[10px] uppercase tracking-[0.25em] text-neutral-400">
-                Foshan Production Base & Showroom
+                Showroom: {SHOWROOM_ADDRESS}
               </p>
               <p className="text-[9px] uppercase tracking-[0.2em] text-neutral-500">
                 © 2026 FMANAR Maison — All rights reserved
@@ -345,7 +330,7 @@ function AboutPage() {
         <section className="relative aspect-[16/9] max-h-[72vh] w-full overflow-hidden bg-neutral-900">
           <img
             src="/about/gongchang.jpg"
-            alt="FMANAR Production Base"
+            alt="FMANAR furniture"
             className="h-full w-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black/70" />
@@ -403,7 +388,7 @@ function AboutPage() {
             <div>
               <p className="font-display text-2xl tracking-[0.3em]">F M A N A R</p>
               <div className="mt-4 max-w-xs space-y-1 text-xs leading-relaxed text-muted-foreground">
-                <p>Address: No. 9 Zhenxing Road, Mailang Village, Longjiang Town, Shunde District, Foshan City, Guangdong Province, China</p>
+                <p>Showroom: {SHOWROOM_ADDRESS}</p>
                 <p>Business hours: 09:00 - 18:00 (UTC+8)</p>
               </div>
             </div>

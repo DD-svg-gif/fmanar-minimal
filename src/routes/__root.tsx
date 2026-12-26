@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/business-info";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -84,17 +85,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "default-src 'self' 'unsafe-inline' 'unsafe-eval' https: http: data: blob: ws: wss:; form-action 'self' https://formspree.io; connect-src 'self' https://formspree.io https://*.supabase.co https://*.lovable.app https://*.lovable.dev https://*.clarity.ms https://*.bing.com wss://*.supabase.co ws: wss:; img-src 'self' data: https: blob: https://*.clarity.ms;",
       },
-      { title: "FMANAR — Luxury Italian Furniture" },
-      { name: "description", content: "Bespoke luxury furniture for living rooms, bedrooms, dining and office spaces. Crafted in Italy." },
+      { title: "FMANAR — Custom Luxury Furniture Manufacturer" },
+      { name: "description", content: "Custom furniture manufactured in China for luxury homes, villas, interior designers and procurement teams. Visit our showroom in Lecong, Foshan." },
       { name: "author", content: "Fmanar" },
-      { property: "og:title", content: "FMANAR — Luxury Italian Furniture" },
-      { property: "og:description", content: "Bespoke luxury furniture for living rooms, bedrooms, dining and office spaces. Crafted in Italy." },
+      { property: "og:title", content: "FMANAR — Custom Luxury Furniture Manufacturer" },
+      { property: "og:description", content: "Custom furniture manufactured in China for luxury homes, villas, interior designers and procurement teams. Visit our showroom in Lecong, Foshan." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "FMANAR — Luxury Italian Furniture" },
-      { name: "twitter:description", content: "Bespoke luxury furniture for living rooms, bedrooms, dining and office spaces. Crafted in Italy." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/14ab34d6-8064-4e67-884d-9a537fd77ce0/id-preview-81a46373--73693f35-7b84-4220-bc36-62c5cb3d517e.lovable.app-1782553839830.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/14ab34d6-8064-4e67-884d-9a537fd77ce0/id-preview-81a46373--73693f35-7b84-4220-bc36-62c5cb3d517e.lovable.app-1782553839830.png" },
+      { name: "twitter:title", content: "FMANAR — Custom Luxury Furniture Manufacturer" },
+      { name: "twitter:description", content: "Custom furniture manufactured in China for luxury homes, villas, interior designers and procurement teams. Visit our showroom in Lecong, Foshan." },
+      { property: "og:image", content: "https://www.fmanar.com/HOME/livingroom.jpg" },
+      { name: "twitter:image", content: "https://www.fmanar.com/HOME/livingroom.jpg" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -106,6 +107,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     // 在这里直接通过 TanStack Router 配置 Head 脚本
     scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org", "@type": "Organization",
+          "@id": SITE_URL + "/#organization", name: "FMANAR", url: SITE_URL,
+          logo: SITE_URL + "/favicon.png", email: "fmnhome2015@gmail.com",
+          description: "Custom furniture manufacturing for luxury homes, interior designers and procurement teams.",
+          location: { "@type": "Place", name: "FMANAR Showroom",
+            address: { "@type": "PostalAddress", streetAddress: "Building A2, Shanghua Intelligent Manufacturing Industrial Park, Shanghua Avenue", addressLocality: "Lecong, Shunde, Foshan", addressRegion: "Guangdong", addressCountry: "CN" }
+          }
+        })
+      },
       {
         type: "text/javascript",
         children: `
