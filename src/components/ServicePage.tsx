@@ -20,6 +20,7 @@ export function ServiceLayout({children}: {children: ReactNode}) {
         <div className="mx-auto grid max-w-[1400px] gap-8 md:grid-cols-2">
           <div><p className="font-display text-2xl tracking-[0.2em]">FMANAR</p><p className="mt-4 max-w-lg text-xs leading-relaxed text-muted-foreground">Showroom: {SHOWROOM_ADDRESS}</p></div>
           <nav aria-label="Project services" className="flex flex-col items-start gap-3 text-sm text-muted-foreground">
+            <a href="/luxury-furniture-manufacturer-china">Luxury furniture manufacturing in China</a>
             {services.map(service => <a key={service.path} href={service.path}>{service.label}</a>)}
             <a href="/showroom">Visit the showroom</a><a href="/delivery">Production & delivery</a><a href="/privacy-policy">Privacy policy</a>
           </nav>

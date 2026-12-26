@@ -8,7 +8,7 @@ import { RequestInfo } from "@/components/RequestInfo";
 import { getCategoryProductCount } from "@/data/product-catalog";
 
 export const Route = createFileRoute("/")({
-  head: () => seoHead("Custom Luxury Furniture Manufacturer in China | FMANAR", "FMANAR manufactures custom furniture for luxury homes, villas, interior designers and procurement teams. Whole-home coordination and a showroom in Lecong, Foshan.", "/"),
+  head: () => seoHead("Luxury Furniture Manufacturer in China | FMANAR", "China luxury furniture manufacturer for villas and whole-home projects. Custom production to drawings, material samples and a showroom in Lecong, Foshan.", "/"),
   component: HomePage,
 });
 

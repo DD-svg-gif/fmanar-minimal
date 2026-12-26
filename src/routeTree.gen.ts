@@ -16,6 +16,7 @@ import { Route as DeliveryRouteImport } from './routes/delivery'
 import { Route as FurnitureProcurementRouteImport } from './routes/furniture-procurement'
 import { Route as ImportantNoticeRouteImport } from './routes/important-notice'
 import { Route as InteriorDesignersRouteImport } from './routes/interior-designers'
+import { Route as LuxuryFurnitureManufacturerChinaRouteImport } from './routes/luxury-furniture-manufacturer-china'
 import { Route as McpRouteImport } from './routes/mcp'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as ProductsRouteImport } from './routes/products'
@@ -63,6 +64,12 @@ const InteriorDesignersRoute = InteriorDesignersRouteImport.update({
   path: '/interior-designers',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LuxuryFurnitureManufacturerChinaRoute =
+  LuxuryFurnitureManufacturerChinaRouteImport.update({
+    id: '/luxury-furniture-manufacturer-china',
+    path: '/luxury-furniture-manufacturer-china',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const McpRoute = McpRouteImport.update({
   id: '/mcp',
   path: '/mcp',
@@ -130,6 +137,7 @@ export interface FileRoutesByFullPath {
   '/furniture-procurement': typeof FurnitureProcurementRoute
   '/important-notice': typeof ImportantNoticeRoute
   '/interior-designers': typeof InteriorDesignersRoute
+  '/luxury-furniture-manufacturer-china': typeof LuxuryFurnitureManufacturerChinaRoute
   '/mcp': typeof McpRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/products': typeof ProductsRoute
@@ -150,6 +158,7 @@ export interface FileRoutesByTo {
   '/furniture-procurement': typeof FurnitureProcurementRoute
   '/important-notice': typeof ImportantNoticeRoute
   '/interior-designers': typeof InteriorDesignersRoute
+  '/luxury-furniture-manufacturer-china': typeof LuxuryFurnitureManufacturerChinaRoute
   '/mcp': typeof McpRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/products': typeof ProductsRoute
@@ -171,6 +180,7 @@ export interface FileRoutesById {
   '/furniture-procurement': typeof FurnitureProcurementRoute
   '/important-notice': typeof ImportantNoticeRoute
   '/interior-designers': typeof InteriorDesignersRoute
+  '/luxury-furniture-manufacturer-china': typeof LuxuryFurnitureManufacturerChinaRoute
   '/mcp': typeof McpRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/products': typeof ProductsRoute
@@ -193,6 +203,7 @@ export interface FileRouteTypes {
     | '/furniture-procurement'
     | '/important-notice'
     | '/interior-designers'
+    | '/luxury-furniture-manufacturer-china'
     | '/mcp'
     | '/privacy-policy'
     | '/products'
@@ -213,6 +224,7 @@ export interface FileRouteTypes {
     | '/furniture-procurement'
     | '/important-notice'
     | '/interior-designers'
+    | '/luxury-furniture-manufacturer-china'
     | '/mcp'
     | '/privacy-policy'
     | '/products'
@@ -233,6 +245,7 @@ export interface FileRouteTypes {
     | '/furniture-procurement'
     | '/important-notice'
     | '/interior-designers'
+    | '/luxury-furniture-manufacturer-china'
     | '/mcp'
     | '/privacy-policy'
     | '/products'
@@ -254,6 +267,7 @@ export interface RootRouteChildren {
   FurnitureProcurementRoute: typeof FurnitureProcurementRoute
   ImportantNoticeRoute: typeof ImportantNoticeRoute
   InteriorDesignersRoute: typeof InteriorDesignersRoute
+  LuxuryFurnitureManufacturerChinaRoute: typeof LuxuryFurnitureManufacturerChinaRoute
   McpRoute: typeof McpRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   ProductsRoute: typeof ProductsRoute
@@ -316,6 +330,13 @@ declare module '@tanstack/react-router' {
       path: '/interior-designers'
       fullPath: '/interior-designers'
       preLoaderRoute: typeof InteriorDesignersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/luxury-furniture-manufacturer-china': {
+      id: '/luxury-furniture-manufacturer-china'
+      path: '/luxury-furniture-manufacturer-china'
+      fullPath: '/luxury-furniture-manufacturer-china'
+      preLoaderRoute: typeof LuxuryFurnitureManufacturerChinaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/mcp': {
@@ -406,6 +427,7 @@ const rootRouteChildren: RootRouteChildren = {
   FurnitureProcurementRoute: FurnitureProcurementRoute,
   ImportantNoticeRoute: ImportantNoticeRoute,
   InteriorDesignersRoute: InteriorDesignersRoute,
+  LuxuryFurnitureManufacturerChinaRoute: LuxuryFurnitureManufacturerChinaRoute,
   McpRoute: McpRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   ProductsRoute: ProductsRoute,

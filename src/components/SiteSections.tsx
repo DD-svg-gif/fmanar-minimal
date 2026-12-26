@@ -40,6 +40,7 @@ export function AboutIntro() {
           <p className="mt-6 text-base leading-relaxed text-muted-foreground">
             FMANAR manufactures furniture for luxury homes, villas and interior design projects. We offer whole-home furniture coordination, production to drawings, and leather, fabric and wood samples. Our showroom is in Lecong, Shunde, Foshan. Production time is 50 working days; timing for customized products is confirmed separately.
           </p>
+          <a href="/luxury-furniture-manufacturer-china" className="mt-6 inline-block border-b border-[--gold] pb-1 text-sm text-[--gold]">Explore our furniture manufacturing capabilities →</a>
 
           {/* 核心数据网格 */}
           <div className="mt-12 grid grid-cols-3 gap-6 border-t border-border/40 pt-10">
