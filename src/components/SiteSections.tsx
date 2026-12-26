@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from "react";
 
 /* ---------------- 1. About + Stats 数据与组件 ---------------- */
 const STATS = [
-  { v: "10+", l: "Years of Experience" },
-  { v: "12,000+", l: "m² Luxury Showroom" },
-  { v: "20,000+", l: "m² Production Base" },
+  { v: "50", l: "Working days · standard production" },
+  { v: "1", l: "Piece minimum order" },
+  { v: "Custom", l: "Production to drawings" },
 ];
 
 export function AboutIntro() {
@@ -21,14 +21,14 @@ export function AboutIntro() {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
           <span className="absolute bottom-6 left-6 text-xs uppercase tracking-[0.3em] text-white/80">
-            Foshan Production Base
+            Furniture Manufacturing
           </span>
         </div>
 
         {/* 右侧品牌故事与统计 */}
         <div className="lg:col-span-7">
           <div className="inline-flex items-center gap-2 rounded-full border border-[--gold]/30 px-3.5 py-1 text-[10px] uppercase tracking-[0.35em] text-[--gold]">
-            <span>Est. 2015</span>
+            <span>FMANAR</span>
             <span className="h-1 w-1 rounded-full bg-[--gold]" />
             <span>Shunde, Foshan</span>
           </div>
@@ -38,11 +38,7 @@ export function AboutIntro() {
           </h2>
 
           <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-            Established in 2015, Foshan Fmanar Furniture is located in Longjiang
-            Town, Shunde District—the prestigious furniture manufacturing
-            capital of China. Integrating R&D, bespoke production, and
-            white-glove global service, we house an independent production base of
-            over 20,000 m² alongside an expansive 12,000 m² private showroom.
+            FMANAR manufactures furniture for luxury homes, villas and interior design projects. We offer whole-home furniture coordination, production to drawings, and leather, fabric and wood samples. Our showroom is in Lecong, Shunde, Foshan. Production time is 50 working days; timing for customized products is confirmed separately.
           </p>
 
           {/* 核心数据网格 */}
@@ -70,7 +66,7 @@ const CUSTOM_ROWS = [
     kicker: "01 / Showroom & Space",
     title: "Who We Are",
     img: "/about/zhangting.jpg",
-    text: "Fmanar Home is your premier manufacturing partner for luxury residences, penthouses, and hospitality projects. We deliver end-to-end bespoke execution—from spatial matching and custom CAD proportioning to flawless onsite delivery.",
+    text: "Fmanar Home is your premier manufacturing partner for luxury residences, penthouses, and hospitality projects. We coordinate whole-home furniture and can manufacture to your project drawings. Discuss the dimensions, materials and delivery arrangements with our team.",
   },
   {
     kicker: "02 / Solid Structure",
@@ -92,9 +88,9 @@ const CUSTOM_ROWS = [
   },
   {
     kicker: "05 / Logistics",
-    title: "Global Ocean Freight & DDP",
+    title: "Home Delivery or Port Handover",
     img: "/about/haiyun.jpg",
-    text: "Comprehensive, transparent worldwide freight logistics. From Full Container Load (FCL) to seamless Door-to-Door (DDP) customs clearance, we ensure hassle-free port-to-villa delivery across North America, Europe, and the Middle East.",
+    text: "We can arrange customs clearance and delivery to your home, or hand over at the port for shipment with your preferred ocean freight provider. The route, costs and delivery scope are confirmed for your order.",
   },
 ];
 
@@ -212,7 +208,7 @@ const REASONS = [
   {
     n: "01",
     t: "Direct Factory Base",
-    d: "20,000+ m² independent facility and direct master artisans ensure complete quality control, faster lead times, and zero intermediary markups.",
+    d: "Work directly with our furniture manufacturing team. Orders can start from one piece, and we accept third-party inspection.",
   },
   {
     n: "02",
@@ -222,7 +218,7 @@ const REASONS = [
   {
     n: "03",
     t: "Worldwide Delivery",
-    d: "End-to-end export packaging, insured international ocean freight, and direct door-to-villa logistics across the globe.",
+    d: "Discuss customs clearance and home delivery, or port handover to your own ocean freight provider. Details are confirmed for your order.",
   },
 ];
 
