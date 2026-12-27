@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { productsByCategory, MINIMAL_COLLECTION } from "@/data/product-catalog";
 import { minimalProducts } from "@/data/minimal-products";
 import { trackEvent } from '@/lib/analytics';
-import { ProductImage } from "@/components/ProductImage";
+import { WatermarkedProductImage as ProductImage } from "@/components/WatermarkedProductImage";
 
 export const Route = createFileRoute("/products")({
   validateSearch: (search: Record<string, unknown>): { category?: string } => ({
