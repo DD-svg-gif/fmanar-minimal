@@ -53,13 +53,18 @@
     state.rendered=result;states[name]=state;
   }
   const observer=new MutationObserver(schedule);
+  function observeContent(){
+    // Analytics may add hidden nodes to body. Only observe site content so that
+    // recorder mutations never trigger translation/recording feedback loops.
+    document.querySelectorAll('header,main,footer,.preview-footer-nav,.social-contact,.fixed,.preview,#whatsapp-dialog').forEach(root=>observer.observe(root,{childList:true,subtree:true,characterData:true}));
+  }
   function schedule() { if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;apply()})} }
   function apply() {
     if(!loaded)return;
     observer.disconnect();
-    document.documentElement.lang=locale;
-    document.documentElement.dir=locale==='ar'?'rtl':'ltr';
-    document.documentElement.dataset.language=locale;
+    if(document.documentElement.lang!==locale)document.documentElement.lang=locale;
+    const direction=locale==='ar'?'rtl':'ltr';if(document.documentElement.dir!==direction)document.documentElement.dir=direction;
+    if(document.documentElement.dataset.language!==locale)document.documentElement.dataset.language=locale;
     const headlines={en:'Custom Furniture<br>for <em>Luxury Homes<br>&amp; Villas.</em>',ar:'أثاث مُصمّم خصيصًا<br><em>للمنازل الفاخرة<br>والفلل.</em>',es:'Muebles a medida<br>para <em>hogares de lujo<br>y villas.</em>',zh:'为豪宅与别墅<br>定制<em>全屋家具。</em>',fr:'Mobilier sur mesure<br>pour <em>maisons de luxe<br>et villas.</em>',ja:'高級住宅・ヴィラのための<br><em>オーダーメイド家具。</em>',ko:'고급 주택과 빌라를 위한<br><em>맞춤 제작 가구.</em>',ru:'Мебель на заказ<br>для <em>роскошных домов<br>и вилл.</em>'};
     const headline=document.querySelector('.hero h1');if(headline&&headline.dataset.locale!==locale){headline.innerHTML=headlines[locale];headline.dataset.locale=locale}
     document.querySelectorAll('select[name=country] option').forEach(option=>{if(!option.hasAttribute('value'))option.value=option.textContent});
@@ -69,11 +74,11 @@
       if(element.closest('[data-no-translate]')||element.id==='gallery-image'||element.closest('.product-card'))return;
       for(const name of ['placeholder','aria-label','alt'])if(element.hasAttribute(name))translateAttribute(element,name);
     });
-    document.title=locale==='en'?originalTitle:(document.querySelector('h1')?.textContent.replace(/\s+/g,' ').trim()||t('Home'))+' | FMANAR';
-    const selector=document.getElementById('language-selector');if(selector){selector.value=locale;selector.setAttribute('aria-label',t('Language'));selector.querySelector('[value=auto]').textContent=t('Automatic (device language)')}
+    const title=locale==='en'?originalTitle:(document.querySelector('h1')?.textContent.replace(/\s+/g,' ').trim()||t('Home'))+' | FMANAR';if(document.title!==title)document.title=title;
+    const selector=document.getElementById('language-selector');if(selector){if(selector.value!==locale)selector.value=locale;const label=t('Language');if(selector.getAttribute('aria-label')!==label)selector.setAttribute('aria-label',label);const option=selector.querySelector('[value=auto]'),text=t('Automatic (device language)');if(option.textContent!==text)option.textContent=text}
     const email=document.querySelector('input[name=email]'),phone=document.querySelector('input[name=phone]');
     if(email&&phone)email.setCustomValidity(email.value.trim()||phone.value.trim()?'':t('Please enter your email address or WhatsApp / phone number.'));
-    observer.observe(document.body,{childList:true,subtree:true,characterData:true});
+    observeContent();
     document.dispatchEvent(new CustomEvent('fmanar:language',{detail:{locale}}));
   }
   function select(value,persist=true){locale=Object.hasOwn(languages,value)?value:'en';if(persist)try{localStorage.setItem(storageKey,locale)}catch{}apply()}
@@ -88,3 +93,4 @@
   document.documentElement.lang=locale;document.documentElement.dir=locale==='ar'?'rtl':'ltr';
   fetch('/new-site/translations.json').then(response=>{if(!response.ok)throw Error('Translation file unavailable');return response.json()}).then(data=>{dictionaries=data;loaded=true;apply()}).catch(()=>{locale='en';loaded=true;apply();console.warn('FMANAR: translation file unavailable; English fallback enabled.')});
 })();
+
