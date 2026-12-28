@@ -1,3 +1,100 @@
 {
-  "buildCommand": "npm run build"
+  "buildCommand": "npm run build",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/new-site/home.html"
+    },
+    {
+      "source": "/products",
+      "destination": "/new-site/products.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/new-site/about.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/new-site/contact.html"
+    },
+    {
+      "source": "/villa-furniture",
+      "destination": "/new-site/villa-furniture.html"
+    },
+    {
+      "source": "/interior-designers",
+      "destination": "/new-site/interior-designers.html"
+    },
+    {
+      "source": "/furniture-procurement",
+      "destination": "/new-site/furniture-procurement.html"
+    },
+    {
+      "source": "/showroom",
+      "destination": "/new-site/showroom.html"
+    },
+    {
+      "source": "/delivery",
+      "destination": "/new-site/delivery.html"
+    },
+    {
+      "source": "/shipping-policy",
+      "destination": "/new-site/shipping-policy.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/new-site/privacy-policy.html"
+    },
+    {
+      "source": "/return-and-refunds",
+      "destination": "/new-site/return-and-refunds.html"
+    },
+    {
+      "source": "/important-notice",
+      "destination": "/new-site/important-notice.html"
+    },
+    {
+      "source": "/luxury-furniture-manufacturer-china",
+      "destination": "/new-site/luxury-furniture-manufacturer-china.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "content-security-policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.lovable.app https://*.lovable.dev https://*.gpteng.co https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' https: blob:; connect-src 'self' https://formsubmit.co https://*.clarity.ms https://*.bing.com https://*.supabase.co https://*.lovable.app https://*.lovable.dev wss://*.supabase.co ws: wss:; frame-src 'self' https://www.google.com https://maps.google.com; frame-ancestors 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+        },
+        {
+          "key": "cross-origin-opener-policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "permissions-policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        },
+        {
+          "key": "referrer-policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "strict-transport-security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "x-content-type-options",
+          "value": "nosniff"
+        },
+        {
+          "key": "x-frame-options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "x-permitted-cross-domain-policies",
+          "value": "none"
+        }
+      ]
+    }
+  ]
 }

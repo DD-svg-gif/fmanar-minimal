@@ -1,0 +1,9 @@
+.language-control{display:flex;align-items:center;flex-shrink:0;margin:0 12px;color:var(--cream)}
+.language-control select{width:110px;margin:0;padding:8px 22px 8px 9px;background:#1d1f19;color:#eeeae0;border:1px solid #ffffff50;font-size:12px;border-radius:0;min-height:38px}
+.language-control option{background:#1d1f19;color:#eeeae0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+html[lang=ar] body{font-family:Tahoma,Arial,sans-serif}html:is([lang=ar],[lang=zh],[lang=ja],[lang=ko]) :is(h1,h2,h3){font-family:Georgia,Tahoma,Arial,sans-serif;letter-spacing:0;line-height:1.3}
+html[dir=rtl] .hero-copy{margin-left:0;margin-right:8%}html[dir=rtl] .roominfo{left:auto;right:24px}html[dir=rtl] .slider{right:auto;left:6%}html[dir=rtl] .proof div{border-right:0;border-left:1px solid #fff2}html[dir=rtl] .proof div:last-child{border:0}html[dir=rtl] .craft li:before{margin-right:0;margin-left:13px}
+.slider,.gallery-controls,#gallery-count{direction:ltr}input[type=email],input[type=tel]{direction:ltr;text-align:start}html[dir=rtl] .contact-grid a[href^="mailto:"],html[dir=rtl] .contact-grid a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
+@media(min-width:768px){header{gap:12px;padding-inline:4%}header nav{gap:18px;flex-wrap:wrap}.language-control{margin-inline:0}html[lang=ru] header nav,html[lang=es] header nav,html[lang=fr] header nav{font-size:9px;letter-spacing:.5px}}
+@media(max-width:767px){header{gap:8px}header>.logo{margin-inline-end:auto;flex-shrink:1}.language-control{margin:0}.language-control select{width:96px;padding-inline:6px;font-size:11px}.menu{flex-shrink:0}html[dir=rtl] .hero-copy{margin:0 23px 80px}html[dir=rtl] .slider{right:auto;left:20px}html[dir=rtl] .proof div:nth-child(2){border-left:0}html[lang=ar] h1{font-size:39px}html[lang=ru] h1{font-size:39px}}
